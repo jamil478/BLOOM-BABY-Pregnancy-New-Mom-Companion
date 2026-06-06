@@ -1,0 +1,3016 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BLOOM & BABY ✿ Pregnancy & New Mom Companion</title>
+  
+  <!-- Premium Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500&family=Josefin+Sans:wght@200;300;400;500;600&family=Petit+Formal+Script&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap" rel="stylesheet">
+  
+  <style>
+    /* =========================================================================
+       1. BALLETCORE DESIGN SYSTEM & ROOT VARIABLES
+       ========================================================================= */
+    :root {
+      /* Backgrounds */
+      --bg-base: #FAF8FC;
+      --bg-warm: #F5F0FA;
+      --bg-card: #FEFEFF;
+      --bg-sidebar: #F7F2FB;
+      --bg-glass: rgba(254, 254, 255, 0.85);
+
+      /* Balletcore Lavender Palette */
+      --lavender-pale: #EDE5F5;
+      --lavender-soft: #D8C8EE;
+      --lavender-main: #B99DD6;
+      --lavender-deep: #8B6BB1;
+      --lavender-dark: #5E4080;
+
+      /* Soft Whites, Creams & Linens */
+      --white-pure: #FFFFFF;
+      --white-warm: #FEF9FF;
+      --tulle: #F8F2FF;
+      --ivory: #FAF6F0;
+      --linen: #F0EAF8;
+
+      /* Blush & Rose Accents */
+      --blush-pale: #FDEEF4;
+      --blush-soft: #F5D5E4;
+      --blush-main: #E8A8C4;
+      --blush-deep: #C47898;
+
+      /* Gold Accents */
+      --gold-pale: #F5EDD0;
+      --gold-soft: #E8D5A0;
+      --gold-main: #C9A96E;
+      --gold-deep: #A07840;
+
+      /* Sage Accents */
+      --sage-pale: #E8F0E4;
+      --sage-soft: #C8DCC0;
+      --sage-main: #8FAF84;
+
+      /* Text Hierarchy */
+      --text-dark: #2D1B4E;
+      --text-mid: #6B4E8A;
+      --text-soft: #A888C4;
+      --text-muted: #CDB8E0;
+      --text-placeholder: #E0D0EE;
+
+      /* Borders and Shadow Gradients */
+      --border-light: #EDE5F5;
+      --border: #D8C8EE;
+      --shadow-lavender: rgba(185, 157, 214, 0.15);
+      --shadow-deep: rgba(45, 27, 78, 0.05);
+      --shadow-hover: rgba(139, 107, 177, 0.15);
+
+      /* Border Radii */
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --radius-xl: 28px;
+      --radius-2xl: 40px;
+      --radius-full: 999px;
+    }
+
+    /* Core Setup & Selection Styles */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      outline: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background-color: var(--bg-base);
+      color: var(--text-dark);
+      min-height: 100vh;
+      overflow-x: hidden;
+      display: flex;
+    }
+
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: var(--bg-base);
+    }
+    ::-webkit-scrollbar-thumb {
+      background: var(--lavender-soft);
+      border-radius: var(--radius-full);
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: var(--lavender-main);
+    }
+
+    ::selection {
+      background: var(--lavender-pale);
+      color: var(--lavender-dark);
+    }
+
+    input, textarea, select, button {
+      font-family: 'DM Sans', sans-serif;
+    }
+
+    /* =========================================================================
+       2. TEXTURE & MATERIAL SYSTEM
+       ========================================================================= */
+    .texture-tulle {
+      background-image:
+        radial-gradient(circle at 25% 25%, rgba(185, 157, 214, 0.04) 1px, transparent 1px),
+        radial-gradient(circle at 75% 75%, rgba(185, 157, 214, 0.03) 1px, transparent 1px);
+      background-size: 12px 12px, 8px 8px;
+    }
+
+    .texture-ribbon {
+      background-image: repeating-linear-gradient(
+        -45deg,
+        transparent,
+        transparent 6px,
+        rgba(185, 157, 214, 0.03) 6px,
+        rgba(185, 157, 214, 0.03) 7px
+      );
+    }
+
+    .frosted-card {
+      background: var(--bg-glass);
+      backdrop-filter: blur(16px) saturate(160%);
+      -webkit-backdrop-filter: blur(16px) saturate(160%);
+      border: 1px solid rgba(255, 255, 255, 0.6);
+    }
+
+    /* =========================================================================
+       3. KEYFRAME ANIMATIONS LIBRARY
+       ========================================================================= */
+    @keyframes tenderFadeIn {
+      from { opacity: 0; transform: translateY(18px) scale(0.97); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    @keyframes bloomIn {
+      0% { opacity: 0; transform: scale(0.92) translateY(18px); }
+      65% { transform: scale(1.015) translateY(-2px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+
+    @keyframes balletSway {
+      0%, 100% { transform: rotate(-3deg) translateY(0px); }
+      50% { transform: rotate(3deg) translateY(-5px); }
+    }
+
+    @keyframes gentleFloat {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      33% { transform: translateY(-6px) rotate(1deg); }
+      66% { transform: translateY(-3px) rotate(-1deg); }
+    }
+
+    @keyframes pearlShimmer {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    @keyframes lavenderGlow {
+      0%, 100% {
+        box-shadow: 0 0 8px rgba(185, 157, 214, 0.2), 0 0 15px rgba(185, 157, 214, 0.05);
+      }
+      50% {
+        box-shadow: 0 0 18px rgba(185, 157, 214, 0.5), 0 0 30px rgba(185, 157, 214, 0.2);
+      }
+    }
+
+    @keyframes heartPulse {
+      0%, 100% { transform: scale(1); opacity: 0.8; }
+      15% { transform: scale(1.25); opacity: 1; }
+      30% { transform: scale(1); opacity: 0.8; }
+      45% { transform: scale(1.15); opacity: 1; }
+      60% { transform: scale(1); opacity: 0.8; }
+    }
+
+    @keyframes starTwinkle {
+      0%, 100% { opacity: 0.3; transform: scale(0.8) rotate(0deg); }
+      50% { opacity: 1; transform: scale(1.15) rotate(15deg); }
+    }
+
+    @keyframes featherDrift {
+      0%, 100% { transform: rotate(-8deg) translateX(0) translateY(0); }
+      50% { transform: rotate(8deg) translateX(6px) translateY(-3px); }
+    }
+
+    @keyframes moonGlow {
+      0%, 100% { filter: drop-shadow(0 0 3px rgba(201, 169, 110, 0.4)); }
+      50% { filter: drop-shadow(0 0 10px rgba(201, 169, 110, 0.8)); }
+    }
+
+    @keyframes cloudDrift {
+      0%, 100% { transform: translateX(0); }
+      50% { transform: translateX(8px); }
+    }
+
+    @keyframes confettiFloat {
+      0% { transform: translateY(0) rotate(0deg) scale(1); opacity: 1; }
+      100% { transform: translateY(-100px) rotate(360deg) scale(0.5); opacity: 0; }
+    }
+
+    @keyframes cursorBlink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    /* Stagger classes */
+    .stagger-1 { animation-delay: 0s; }
+    .stagger-2 { animation-delay: 0.09s; }
+    .stagger-3 { animation-delay: 0.18s; }
+    .stagger-4 { animation-delay: 0.27s; }
+    .stagger-5 { animation-delay: 0.36s; }
+
+    /* =========================================================================
+       4. MAIN LAYOUT ARCHITECTURE
+       ========================================================================= */
+    /* Sidebar Area */
+    .sidebar {
+      width: 268px;
+      background-color: var(--bg-sidebar);
+      height: 100vh;
+      position: fixed;
+      left: 0;
+      top: 0;
+      z-index: 100;
+      border-right: 1px solid var(--border-light);
+      box-shadow: 3px 0 24px var(--shadow-lavender);
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      padding-bottom: 30px;
+    }
+
+    .sidebar-top {
+      padding: 32px 24px 20px 24px;
+      text-align: center;
+      position: relative;
+    }
+
+    .sidebar-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-weight: 600;
+      font-size: 20px;
+      color: var(--lavender-deep);
+      margin-top: 10px;
+      letter-spacing: 0.05em;
+    }
+
+    .sidebar-tagline {
+      font-family: 'Josefin Sans', sans-serif;
+      font-weight: 200;
+      font-size: 9.5px;
+      color: var(--text-soft);
+      letter-spacing: 3.5px;
+      text-transform: uppercase;
+      margin-top: 4px;
+    }
+
+    .sidebar-divider {
+      width: 60%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold-soft), transparent);
+      margin: 14px auto 0 auto;
+    }
+
+    .nav-group-title {
+      font-family: 'Josefin Sans', sans-serif;
+      font-weight: 200;
+      font-size: 9px;
+      color: var(--text-muted);
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      margin: 22px 0 6px 20px;
+    }
+
+    .nav-list {
+      list-style: none;
+      padding: 0 14px;
+    }
+
+    .nav-item {
+      display: flex;
+      align-items: center;
+      padding: 9px 16px;
+      border-radius: var(--radius-full);
+      color: var(--text-mid);
+      text-decoration: none;
+      font-size: 13px;
+      margin-bottom: 3px;
+      cursor: pointer;
+      transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+      position: relative;
+    }
+
+    .nav-item i {
+      margin-right: 10px;
+      font-style: normal;
+      font-size: 15px;
+    }
+
+    .nav-item:hover {
+      background: linear-gradient(135deg, rgba(237, 229, 245, 0.8), rgba(237, 229, 245, 0.2));
+      color: var(--lavender-dark);
+      transform: translateX(4px);
+    }
+
+    .nav-item.active {
+      background: linear-gradient(135deg, var(--lavender-pale), var(--blush-pale));
+      color: var(--lavender-dark);
+      font-weight: 500;
+      box-shadow: 0 4px 15px var(--shadow-lavender);
+    }
+
+    .nav-item.active::before {
+      content: "";
+      position: absolute;
+      left: 6px;
+      top: 25%;
+      height: 50%;
+      width: 3px;
+      background-color: var(--lavender-main);
+      border-radius: var(--radius-full);
+      animation: lavenderGlow 2s ease infinite;
+    }
+
+    .nav-item .active-badge {
+      position: absolute;
+      right: 14px;
+      font-size: 9px;
+      display: none;
+    }
+
+    .nav-item.active .active-badge {
+      display: inline-block;
+    }
+
+    .sidebar-bottom {
+      margin-top: auto;
+      padding: 24px 20px 0 20px;
+      text-align: center;
+      border-top: 1px dashed var(--border-light);
+    }
+
+    .sidebar-quote {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 11px;
+      color: var(--text-soft);
+      margin-bottom: 6px;
+    }
+
+    .sidebar-pregnancy-state {
+      font-size: 10px;
+      font-family: 'Josefin Sans', sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--lavender-deep);
+      font-weight: 500;
+    }
+
+    /* Main Area layout wrapper */
+    .main-wrapper {
+      margin-left: 268px;
+      width: calc(100% - 268px);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Desktop top bar */
+    .top-bar {
+      height: 64px;
+      background: rgba(250, 248, 252, 0.85);
+      backdrop-filter: blur(16px) saturate(180%);
+      -webkit-backdrop-filter: blur(16px) saturate(180%);
+      border-bottom: 1px solid var(--border-light);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 40px;
+      position: sticky;
+      top: 0;
+      z-index: 90;
+    }
+
+    .breadcrumb {
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: 10px;
+      font-weight: 300;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .topbar-quote {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 14.5px;
+      color: var(--lavender-deep);
+    }
+
+    .date-pill {
+      background: linear-gradient(135deg, var(--blush-pale), var(--bg-card));
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-full);
+      padding: 5px 14px;
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--lavender-dark);
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    /* Floating canvas ambient setup */
+    #ambient-canvas-container {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Content Area Frame */
+    .content-container {
+      padding: 40px;
+      flex-grow: 1;
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .planner-page {
+      display: none;
+      opacity: 0;
+      transform: translateY(18px) scale(0.98);
+      transition: all 0.45s cubic-bezier(0.25, 1, 0.5, 1);
+    }
+
+    .planner-page.active {
+      display: block;
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    /* =========================================================================
+       5. REUSABLE AESTHETIC COMPONENT STYLES
+       ========================================================================= */
+    .coquette-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+      position: relative;
+      overflow: hidden;
+      transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+      animation: bloomIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+    }
+
+    .coquette-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--lavender-soft);
+    }
+
+    /* Grid layout frameworks */
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-bottom: 30px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 30px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-bottom: 30px; }
+
+    /* Custom Checkbox Setup */
+    .coquette-checkbox {
+      display: inline-flex;
+      align-items: center;
+      cursor: pointer;
+      position: relative;
+    }
+
+    .coquette-checkbox input {
+      position: absolute;
+      opacity: 0;
+      cursor: pointer;
+      height: 0;
+      width: 0;
+    }
+
+    .checkmark {
+      height: 20px;
+      width: 20px;
+      background-color: var(--white-warm);
+      border: 1px solid var(--border);
+      border-radius: 50%;
+      margin-right: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+      position: relative;
+    }
+
+    .coquette-checkbox:hover .checkmark {
+      transform: scale(1.1);
+      border-color: var(--lavender-main);
+    }
+
+    .coquette-checkbox input:checked ~ .checkmark {
+      background-color: var(--lavender-pale);
+      border-color: var(--lavender-deep);
+      animation: heartPulse 0.35s ease-out;
+    }
+
+    .checkmark::after {
+      content: "✿";
+      color: var(--lavender-deep);
+      font-size: 10px;
+      display: none;
+    }
+
+    .coquette-checkbox input:checked ~ .checkmark::after {
+      display: block;
+    }
+
+    .coquette-checkbox input:checked ~ .checkbox-label {
+      text-decoration: line-through;
+      color: var(--text-soft);
+    }
+
+    .checkbox-label {
+      font-size: 13.5px;
+      color: var(--text-dark);
+      transition: all 0.2s;
+    }
+
+    /* Buttons with Ballet Shimmer */
+    .coquette-btn {
+      background: linear-gradient(135deg, var(--lavender-pale), var(--blush-pale));
+      border: 1px solid var(--border);
+      color: var(--lavender-dark);
+      padding: 9px 20px;
+      border-radius: var(--radius-full);
+      font-family: 'Josefin Sans', sans-serif;
+      font-weight: 400;
+      font-size: 11.5px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.25s;
+    }
+
+    .coquette-btn:hover {
+      background: linear-gradient(135deg, var(--lavender-soft), var(--blush-soft));
+      transform: translateY(-1px) scale(1.02);
+      box-shadow: 0 4px 10px var(--shadow-lavender);
+    }
+
+    .coquette-btn-gold {
+      background: linear-gradient(135deg, var(--gold-pale), var(--bg-card));
+      border: 1px solid var(--gold-soft);
+      color: var(--gold-deep);
+    }
+
+    /* Common Fields and Forms */
+    .coquette-textarea {
+      width: 100%;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 12px;
+      font-size: 13.5px;
+      color: var(--text-dark);
+      background: var(--white-warm);
+      transition: all 0.2s;
+      resize: none;
+    }
+
+    .coquette-textarea:focus {
+      border-color: var(--lavender-soft);
+      box-shadow: 0 0 8px var(--shadow-lavender);
+    }
+
+    /* Dropdowns & Pickers */
+    .coquette-select, .coquette-input {
+      padding: 8px 14px;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      background-color: var(--white-warm);
+      color: var(--text-dark);
+      font-size: 13px;
+      transition: border-color 0.2s;
+    }
+
+    .coquette-select:focus, .coquette-input:focus {
+      border-color: var(--lavender-soft);
+    }
+
+    /* =========================================================================
+       6. INTRODUCTORY COVER PAGE COVER
+       ========================================================================= */
+    .cover-view {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background: 
+        radial-gradient(ellipse 70% 50% at 20% 30%, rgba(237, 229, 245, 0.9), transparent),
+        radial-gradient(ellipse 60% 70% at 80% 70%, rgba(245, 213, 228, 0.7), transparent),
+        radial-gradient(ellipse 80% 60% at 50% 50%, rgba(250, 248, 252, 1), transparent);
+      background-size: 200% 200%;
+      animation: pearlShimmer 10s ease infinite;
+      z-index: 1000;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      transition: transform 1s cubic-bezier(0.76, 0, 0.24, 1);
+      overflow: hidden;
+    }
+
+    .cover-view.dismissed {
+      transform: translateY(-100%);
+    }
+
+    .cover-badge {
+      font-family: 'Josefin Sans', sans-serif;
+      font-weight: 300;
+      font-size: 10px;
+      color: var(--lavender-deep);
+      letter-spacing: 5px;
+      background: var(--lavender-pale);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-full);
+      padding: 8px 24px;
+      margin-bottom: 24px;
+      text-transform: uppercase;
+    }
+
+    .cover-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: clamp(60px, 12vw, 120px);
+      color: var(--lavender-dark);
+      text-shadow: 0 4px 40px rgba(94, 64, 128, 0.15);
+      line-height: 0.9;
+    }
+
+    .cover-subtitle {
+      font-family: 'Josefin Sans', sans-serif;
+      font-weight: 300;
+      font-size: clamp(14px, 3vw, 24px);
+      color: var(--text-soft);
+      letter-spacing: 8px;
+      text-transform: uppercase;
+      margin-top: 4px;
+      margin-bottom: 20px;
+    }
+
+    .cover-tagline {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 18px;
+      color: var(--lavender-deep);
+      margin-bottom: 35px;
+      max-width: 500px;
+      padding: 0 20px;
+    }
+
+    /* Mobile Menu Header */
+    .mobile-nav-header {
+      display: none;
+      height: 58px;
+      background-color: var(--bg-sidebar);
+      border-bottom: 1px solid var(--border-light);
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 105;
+      padding: 0 16px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    /* =========================================================================
+       7. MODULE SPECIFIC LAYOUT SCENARIOS
+       ========================================================================= */
+    /* Page 1: Hero Card Welcome */
+    .welcome-hero {
+      background: linear-gradient(135deg, #EDE5F5, #F5D5E4, #EDE5F5, #F0EAF8);
+      background-size: 300% 300%;
+      animation: pearlShimmer 8s ease infinite;
+      border-radius: var(--radius-2xl);
+      padding: 44px 40px;
+      position: relative;
+      overflow: hidden;
+      margin-bottom: 30px;
+      border: 1px solid var(--border-light);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .welcome-hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 700;
+      font-style: italic;
+      font-size: clamp(32px, 5vw, 50px);
+      color: var(--lavender-dark);
+      text-shadow: 0 2px 15px rgba(94, 64, 128, 0.15);
+      margin-bottom: 8px;
+    }
+
+    .typewriter-caption {
+      font-size: 15px;
+      color: var(--lavender-deep);
+      background: rgba(255, 255, 255, 0.5);
+      padding: 4px 14px;
+      border-radius: var(--radius-full);
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+    }
+
+    .caption-cursor {
+      width: 2px;
+      height: 15px;
+      background-color: var(--lavender-deep);
+      animation: cursorBlink 0.8s infinite;
+    }
+
+    /* Onboarding Setup Box card */
+    .onboarding-card {
+      border: 1.5px dashed var(--lavender-main);
+      background-color: var(--white-warm);
+      margin-bottom: 30px;
+    }
+
+    /* SVGs Progress Ring for Pregnancy count */
+    .ring-svg-container {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .ring-svg-text {
+      position: absolute;
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 700;
+      font-style: italic;
+      color: var(--lavender-dark);
+      text-align: center;
+    }
+
+    /* Horizontal scrollable week selector (Page 2) */
+    .week-scroll-ribbon {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      padding: 10px 0 20px 0;
+      margin-bottom: 30px;
+      scrollbar-width: none;
+    }
+
+    .week-scroll-ribbon::-webkit-scrollbar {
+      display: none;
+    }
+
+    .week-scroll-pill {
+      flex: 0 0 auto;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-light);
+      padding: 10px 20px;
+      border-radius: var(--radius-full);
+      font-family: 'Josefin Sans', sans-serif;
+      font-weight: 400;
+      font-size: 12px;
+      color: var(--text-mid);
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .week-scroll-pill:hover {
+      border-color: var(--lavender-main);
+      transform: translateY(-1px);
+    }
+
+    .week-scroll-pill.active {
+      background: linear-gradient(135deg, var(--lavender-pale), var(--blush-pale));
+      border-color: var(--lavender-main);
+      color: var(--lavender-dark);
+      font-weight: 500;
+      box-shadow: 0 4px 10px var(--shadow-lavender);
+    }
+
+    /* Size comparison card visualization */
+    .size-illustration-box {
+      background: linear-gradient(135deg, var(--white-warm), var(--tulle));
+      border-radius: var(--radius-xl);
+      padding: 30px;
+      text-align: center;
+      border: 1px solid var(--border-light);
+      margin-bottom: 24px;
+    }
+
+    .size-emoji {
+      font-size: 64px;
+      margin-bottom: 12px;
+      animation: gentleFloat 4s ease-in-out infinite;
+    }
+
+    /* Interactive Drop / H2O fills (Page 4) */
+    .water-tracker-row {
+      display: flex;
+      gap: 12px;
+      justify-content: space-between;
+      margin-top: 15px;
+    }
+
+    .water-drop-svg {
+      cursor: pointer;
+      transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .water-drop-svg:hover {
+      transform: scale(1.2);
+    }
+
+    .water-drop-fill {
+      fill: var(--lavender-main);
+      transform: scaleY(0);
+      transform-origin: bottom;
+      transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .water-drop-svg.filled .water-drop-fill {
+      transform: scaleY(1);
+    }
+
+    /* stationery paper texture (Page 5) */
+    .stationery-line-card {
+      background: var(--ivory);
+      border: 1px solid #E3D9C9;
+      border-radius: var(--radius-lg);
+      padding: 30px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .stationery-paper {
+      background-image: linear-gradient(rgba(185, 157, 214, 0.08) 1px, transparent 1px);
+      background-size: 100% 30px;
+      line-height: 30px;
+    }
+
+    .stationery-textarea {
+      width: 100%;
+      border: none;
+      background: transparent;
+      resize: none;
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 15px;
+      line-height: 30px;
+      color: var(--text-dark);
+      min-height: 300px;
+    }
+
+    /* Expandable Letters cards */
+    .letter-accordion-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      margin-bottom: 12px;
+      cursor: pointer;
+      transition: all 0.25s;
+    }
+
+    .letter-accordion-card:hover {
+      border-color: var(--lavender-main);
+      transform: translateY(-2px);
+    }
+
+    .letter-accordion-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+      font-size: 13.5px;
+      color: var(--text-mid);
+      line-height: 1.6;
+      padding-top: 0;
+    }
+
+    .letter-accordion-card.open .letter-accordion-content {
+      max-height: 300px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border-light);
+      margin-top: 8px;
+    }
+
+    /* Emotional Level Selection indicators (Page 9) */
+    .emotion-level-row {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 15px;
+    }
+
+    .emotion-level-pill {
+      padding: 14px 20px;
+      background-color: var(--white-warm);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      font-size: 13.5px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: all 0.25s;
+    }
+
+    .emotion-level-pill:hover {
+      transform: translateX(4px);
+      border-color: var(--lavender-soft);
+    }
+
+    .emotion-level-pill.selected {
+      background: linear-gradient(135deg, var(--lavender-pale), var(--blush-pale));
+      border-color: var(--lavender-main);
+      box-shadow: 0 4px 10px var(--shadow-lavender);
+      font-weight: 500;
+    }
+
+    /* Breathing Sanctuary Circle UI */
+    .calm-breath-sphere {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--lavender-pale), var(--blush-soft));
+      box-shadow: var(--shadow-lavender);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--lavender-dark);
+      transition: transform 4s cubic-bezier(0.4, 0, 0.2, 1);
+      margin: 20px auto;
+    }
+
+    /* Split layout Journal Section (Page 10) */
+    .journal-split-layout {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 24px;
+    }
+
+    .journal-sidebar-entries {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-height: 500px;
+      overflow-y: auto;
+    }
+
+    .journal-sidebar-pill {
+      padding: 12px 16px;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .journal-sidebar-pill:hover {
+      border-color: var(--lavender-soft);
+    }
+
+    .journal-sidebar-pill.active {
+      background: var(--lavender-pale);
+      border-color: var(--lavender-main);
+    }
+
+    /* Gratitude Jar SVG Container */
+    .grat-jar-container {
+      text-align: center;
+      padding: 20px 0;
+      position: relative;
+    }
+
+    .grat-jar-svg {
+      width: 130px;
+      height: 190px;
+    }
+
+    .grat-jar-fill {
+      fill: var(--lavender-pale);
+      transition: height 0.6s cubic-bezier(0.25, 1, 0.5, 1), y 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+    }
+
+    /* Star ratings customization */
+    .rating-star {
+      font-size: 24px;
+      cursor: pointer;
+      color: var(--text-muted);
+      transition: color 0.15s;
+    }
+
+    /* =========================================================================
+       8. RESPONSIVE DESIGN ADJUSTMENTS
+       ========================================================================= */
+    @media (max-width: 992px) {
+      .sidebar {
+        transform: translateX(-100%);
+        transition: transform 0.4s cubic-bezier(0.76, 0, 0.24, 1);
+        z-index: 1000;
+      }
+
+      .sidebar.mobile-open {
+        transform: translateX(0);
+      }
+
+      .main-wrapper {
+        margin-left: 0;
+        width: 100%;
+        padding-top: 58px; /* Offset for header spacing */
+      }
+
+      .mobile-nav-header {
+        display: flex;
+      }
+
+      .top-bar {
+        display: none;
+      }
+
+      .grid-4, .grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 576px) {
+      .grid-4, .grid-3, .grid-2, .journal-split-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .content-container {
+        padding: 20px;
+      }
+
+      .welcome-hero {
+        padding: 24px;
+      }
+    }
+  </style>
+</head>
+<body class="texture-tulle">
+
+  <!-- Ambient Physics canvas backdrop -->
+  <div id="ambient-canvas-container">
+    <canvas id="ambient-canvas"></canvas>
+  </div>
+
+  <!-- =========================================================================
+       COVER VIEW (Sacred Entry Overlay)
+       ========================================================================= -->
+  <section class="cover-view" id="cover-screen">
+    <div class="cover-badge">✿ Your Sacred Journey ✿</div>
+    <h1 class="cover-title">BLOOM</h1>
+    <div class="cover-subtitle">& BABY</div>
+    
+    <!-- Long-tailed ballet bow decoration (Primary SVG) -->
+    <svg class="deco-ballet-bow" style="width: 90px; height: 75px; margin-bottom: 24px; animation: balletSway 4s ease-in-out infinite;" viewBox="0 0 100 80">
+      <path d="M50,45 C35,20 15,20 15,35 C15,50 35,50 50,45 Z" fill="none" stroke="var(--gold-main)" stroke-width="2"/>
+      <path d="M50,45 C65,20 85,20 85,35 C85,50 65,50 50,45 Z" fill="none" stroke="var(--gold-main)" stroke-width="2"/>
+      <circle cx="50" cy="45" r="5" fill="var(--gold-deep)"/>
+      <path d="M48,48 C42,65 30,78 20,80" stroke="var(--gold-soft)" stroke-width="2" stroke-linecap="round" fill="none"/>
+      <path d="M52,48 C58,65 70,78 80,80" stroke="var(--gold-soft)" stroke-width="2" stroke-linecap="round" fill="none"/>
+    </svg>
+
+    <p class="cover-tagline">"Every moment of this journey is sacred."</p>
+    
+    <div id="cover-personalized-reveal" style="display: none; margin-bottom: 20px;">
+      <p style="font-family: 'Petit Formal Script', cursive; font-size: 22px; color: var(--blush-deep);" id="personalized-baby-message"></p>
+    </div>
+
+    <button class="coquette-btn" onclick="dismissCover()" style="padding: 14px 34px;">Begin Your Journey ✿</button>
+    
+    <div class="cover-footer" style="position: absolute; bottom: 30px;">2026 EDITION · MADE WITH LOVE FOR MAMA & BABY</div>
+  </section>
+
+  <!-- =========================================================================
+       MOBILE NAVIGATION HEADER
+       ========================================================================= -->
+  <header class="mobile-nav-header">
+    <button class="coquette-btn" onclick="toggleSidebar()" style="padding: 6px 12px; font-size: 14px;">✿ Menu</button>
+    <div style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 18px; color: var(--lavender-deep);">Bloom & Baby ✿</div>
+    <div style="width: 50px;"></div>
+  </header>
+
+  <!-- =========================================================================
+       SIDEBAR INTERACTION FRAMEWORK
+       ========================================================================= -->
+  <aside class="sidebar" id="app-sidebar">
+    <div class="sidebar-top texture-tulle">
+      <!-- Miniature bow top decoration -->
+      <svg class="deco-ballet-bow" style="width: 48px; height: 35px; display: block; margin: 0 auto 10px auto;" viewBox="0 0 100 80">
+        <path d="M50,45 C35,20 15,20 15,35 C15,50 35,50 50,45 Z" fill="var(--lavender-pale)"/>
+        <path d="M50,45 C65,20 85,20 85,35 C85,50 65,50 50,45 Z" fill="var(--lavender-pale)"/>
+        <circle cx="50" cy="45" r="5" fill="var(--lavender-main)"/>
+        <path d="M48,48 C42,65 30,78 20,80" stroke="var(--lavender-pale)" stroke-width="3" stroke-linecap="round" fill="none"/>
+        <path d="M52,48 C58,65 70,78 80,80" stroke="var(--lavender-pale)" stroke-width="3" stroke-linecap="round" fill="none"/>
+      </svg>
+      <div class="sidebar-logo">BLOOM & BABY</div>
+      <div class="sidebar-tagline">✿ your sacred journey ✿</div>
+      <div class="sidebar-divider"></div>
+    </div>
+
+    <!-- Group Navigation blocks -->
+    <div class="nav-group-title">✿ PREGNANCY</div>
+    <ul class="nav-list">
+      <li><a class="nav-item active" onclick="navigate('dashboard')"><i>🤰</i> My Journey (Dashboard) <span class="active-badge">✿</span></a></li>
+      <li><a class="nav-item" onclick="navigate('weeks')"><i>🌱</i> Week by Week <span class="active-badge">✿</span></a></li>
+      <li><a class="nav-item" onclick="navigate('doctor')"><i>🏥</i> Doctor Visits <span class="active-badge">✿</span></a></li>
+      <li><a class="nav-item" onclick="navigate('nutrition')"><i>💊</i> Health & Nutrition <span class="active-badge">✿</span></a></li>
+    </ul>
+
+    <div class="nav-group-title">🌙 MAMA WELLNESS</div>
+    <ul class="nav-list">
+      <li><a class="nav-item" onclick="navigate('letters')"><i>💌</i> Letters to Baby <span class="active-badge">✿</span></a></li>
+      <li><a class="nav-item" onclick="navigate('postpartum')"><i>💗</i> Postpartum Care <span class="active-badge">✿</span></a></li>
+      <li><a class="nav-item" onclick="navigate('journal')"><i>📖</i> Pregnancy Journal <span class="active-badge">✿</span></a></li>
+    </ul>
+
+    <div class="nav-group-title">👶 NEW BABY</div>
+    <ul class="nav-list">
+      <li><a class="nav-item" onclick="navigate('babylog')"><i>🍼</i> Baby's Daily Log <span class="active-badge">✿</span></a></li>
+      <li><a class="nav-item" onclick="navigate('milestones')"><i>⭐</i> Milestones <span class="active-badge">✿</span></a></li>
+      <li><a class="nav-item" onclick="navigate('sleep')"><i>😴</i> Sleep Schedule <span class="active-badge">✿</span></a></li>
+      <li><a class="nav-item" onclick="navigate('babybook')"><i>🎀</i> Baby Book <span class="active-badge">✿</span></a></li>
+    </ul>
+
+    <div class="nav-group-title">✦ MEMORIES</div>
+    <ul class="nav-list">
+      <li><a class="nav-item" onclick="navigate('gratitude')"><i>🌟</i> Gratitude Jar <span class="active-badge">✿</span></a></li>
+    </ul>
+
+    <div class="sidebar-bottom">
+      <div class="sidebar-quote">"You are doing beautifully, mama."</div>
+      <div class="sidebar-pregnancy-state" id="sidebar-countdown-indicator">Week 28 Along</div>
+    </div>
+  </aside>
+
+  <!-- =========================================================================
+       MAIN DESKTOP WORKING AREA
+       ========================================================================= -->
+  <div class="main-wrapper">
+    
+    <!-- Sticky bar desktop header -->
+    <header class="top-bar">
+      <div class="breadcrumb" id="app-breadcrumb">BLOOM & BABY ✿ PREGNANCY ✿ DASHBOARD</div>
+      <div class="topbar-quote">"Every heartbeat is a sacred love song."</div>
+      <div class="date-pill">🎀 <span id="desktop-date-pill">June 6, 2026</span></div>
+    </header>
+
+    <!-- CONTENT ELEMENT PORTALS -->
+    <main class="content-container">
+
+      <!-- =======================================================================
+           PAGE 1: MY JOURNEY HOME DASHBOARD
+           ======================================================================= -->
+      <section class="planner-page active" id="page-dashboard">
+        
+        <!-- Welcome Hero Banner -->
+        <div class="welcome-hero">
+          <h1 id="onboarding-welcome-name">Hello, Mama ✿</h1>
+          <div class="typewriter-caption">
+            <span id="welcome-typewriter">You are growing a miracle 🌸</span>
+            <span class="caption-cursor"></span>
+          </div>
+        </div>
+
+        <!-- Setup Onboarding Overlay/Block -->
+        <div class="coquette-card onboarding-card" id="onboarding-setup-box">
+          <h3 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; margin-bottom: 12px; color: var(--lavender-dark);">Welcome to your sacred space ✨</h3>
+          <p style="font-size: 13.5px; color: var(--text-mid); margin-bottom: 20px;">Let's customize your companion planner to match your personal timeline perfectly.</p>
+          <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin-bottom: 20px;">
+            <div style="display: flex; flex-direction: column;">
+              <label style="font-size: 11px; font-weight: 500; margin-bottom: 4px;">Your Name</label>
+              <input type="text" id="onboard-mama-name" class="coquette-input" placeholder="e.g. Eleanor">
+            </div>
+            <div style="display: flex; flex-direction: column;">
+              <label style="font-size: 11px; font-weight: 500; margin-bottom: 4px;">Baby's Nickname</label>
+              <input type="text" id="onboard-baby-name" class="coquette-input" placeholder="e.g. Little Poppy">
+            </div>
+            <div style="display: flex; flex-direction: column;">
+              <label style="font-size: 11px; font-weight: 500; margin-bottom: 4px;">Baby's Due Date</label>
+              <input type="date" id="onboard-due-date" class="coquette-input">
+            </div>
+          </div>
+          <button class="coquette-btn" onclick="saveMamaOnboarding()">Secure & Save Settings ✿</button>
+        </div>
+
+        <!-- Main Stats Panel -->
+        <div class="grid-4 stagger-2">
+          <div class="coquette-card">
+            <div style="font-family: 'Cormorant Garamond', serif; font-size: 48px; font-weight: 700; color: var(--lavender-deep); line-height: 1;" id="dash-weeks-pill">28</div>
+            <div style="font-size: 11px; text-transform: uppercase; letter-spacing: 1.5px; color: var(--text-mid); margin-top: 6px;">Weeks Pregnant 🌱</div>
+          </div>
+          <div class="coquette-card">
+            <div style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 24px; color: var(--blush-deep); font-weight: 500; margin-bottom: 6px;" id="dash-trimester-pill">Second</div>
+            <div style="font-size: 11px; text-transform: uppercase; letter-spacing: 1.5px; color: var(--text-mid);">Current Trimester</div>
+          </div>
+          <div class="coquette-card" style="display: flex; align-items: center; justify-content: space-between;">
+            <div>
+              <div style="font-family: 'Cormorant Garamond', serif; font-size: 48px; font-weight: 700; color: var(--gold-deep); line-height: 1;" id="dash-days-count">84</div>
+              <div style="font-size: 11px; text-transform: uppercase; letter-spacing: 1.5px; color: var(--text-mid); margin-top: 6px;">Days to Meet 💗</div>
+            </div>
+            <span style="font-size: 26px; animation: heartPulse 1.5s ease infinite;">❤️</span>
+          </div>
+          <div class="coquette-card">
+            <div style="font-family: 'Cormorant Garamond', serif; font-size: 48px; font-weight: 700; color: var(--lavender-deep); line-height: 1;" id="dash-visits-count">3</div>
+            <div style="font-size: 11px; text-transform: uppercase; letter-spacing: 1.5px; color: var(--text-mid); margin-top: 6px;">Visits Logged 🏥</div>
+          </div>
+        </div>
+
+        <!-- Quick Access Widgets -->
+        <div class="grid-3 stagger-3">
+          <!-- Size comparison quick visual widget -->
+          <div class="coquette-card" style="cursor: pointer;" onclick="navigate('weeks')">
+            <div style="font-size: 11px; text-transform: uppercase; color: var(--text-soft); font-weight: 500; letter-spacing: 1.5px; margin-bottom: 8px;">Development visual</div>
+            <div style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; color: var(--lavender-dark); margin-bottom: 12px;" id="dash-growth-vegetable">Baby is the size of an eggplant!</div>
+            <div style="display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--text-mid);">
+              <span>Details & facts</span>
+              <span>→</span>
+            </div>
+          </div>
+
+          <!-- Letters widget preview -->
+          <div class="coquette-card" style="cursor: pointer;" onclick="navigate('letters')">
+            <div style="font-size: 11px; text-transform: uppercase; color: var(--text-soft); font-weight: 500; letter-spacing: 1.5px; margin-bottom: 8px;">Write today's letter</div>
+            <div style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; color: var(--blush-deep); margin-bottom: 12px;">"To my dearest little one, today I felt you dance..."</div>
+            <div style="display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--text-mid);">
+              <span>Stationery box</span>
+              <span>→</span>
+            </div>
+          </div>
+
+          <!-- Doctor checkup quick action -->
+          <div class="coquette-card" style="cursor: pointer;" onclick="navigate('doctor')">
+            <div style="font-size: 11px; text-transform: uppercase; color: var(--text-soft); font-weight: 500; letter-spacing: 1.5px; margin-bottom: 8px;">Appointments</div>
+            <div style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; color: var(--gold-deep); margin-bottom: 12px;">Plan visits & medical logs</div>
+            <div style="display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--text-mid);">
+              <span>Log a visit</span>
+              <span>→</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Weekly emotions checkin -->
+        <div class="coquette-card stagger-4">
+          <h3 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; color: var(--lavender-dark); margin-bottom: 8px;">How are you feeling this week, mama? 💗</h3>
+          <p style="font-size: 12px; color: var(--text-mid); margin-bottom: 15px;">Motherhood is a mosaic of emotions. Select all that resonate with you today:</p>
+          <div style="display: flex; gap: 10px; flex-wrap: wrap;" id="weekly-emotions-cloud">
+            <span class="coquette-btn" onclick="toggleDashboardEmotion(this)">🥰 Loved</span>
+            <span class="coquette-btn" onclick="toggleDashboardEmotion(this)">🌸 Glowing</span>
+            <span class="coquette-btn" onclick="toggleDashboardEmotion(this)">😌 Peaceful</span>
+            <span class="coquette-btn" onclick="toggleDashboardEmotion(this)">😴 Tired</span>
+            <span class="coquette-btn" onclick="toggleDashboardEmotion(this)">🥺 Emotional</span>
+            <span class="coquette-btn" onclick="toggleDashboardEmotion(this)">😰 Anxious</span>
+            <span class="coquette-btn" onclick="toggleDashboardEmotion(this)">🤢 Nauseous</span>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- =======================================================================
+           PAGE 2: WEEK BY WEEK JOURNEY
+           ======================================================================= -->
+      <section class="planner-page" id="page-weeks">
+        <h2 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 24px; color: var(--lavender-dark); margin-bottom: 4px;">🌱 Week by Week Journey</h2>
+        <p style="font-size: 13px; color: var(--text-mid); margin-bottom: 24px;">Follow your baby's delicate growth and your changing body across the weeks.</p>
+        
+        <!-- Horizontal scrolling Week Ribbon -->
+        <div class="week-scroll-ribbon" id="week-scroll-container">
+          <!-- Generated Dynamically in Javascript -->
+        </div>
+
+        <!-- Selected Week Hero Info Card -->
+        <div class="grid-2">
+          
+          <!-- Column 1: Baby Development Size Comparison -->
+          <div class="coquette-card">
+            <div class="size-illustration-box">
+              <div class="size-emoji" id="week-growth-emoji">🍆</div>
+              <h3 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 20px; color: var(--lavender-dark);" id="week-growth-title">Eggplant</h3>
+              <p style="font-size: 13px; color: var(--text-soft); margin-top: 4px;" id="week-growth-specs">Length: ~14.8 inches · Weight: ~2.2 lbs</p>
+            </div>
+
+            <h4 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 16px; color: var(--lavender-deep); margin-bottom: 10px;">Baby's Milestones This Week:</h4>
+            <ul style="list-style: none; padding: 0;" id="week-baby-bullets">
+              <!-- JS Injected -->
+            </ul>
+          </div>
+
+          <!-- Column 2: Mama's Body Symptoms Check-in -->
+          <div class="coquette-card">
+            <h3 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; color: var(--lavender-dark); margin-bottom: 12px;">What's happening to your body:</h3>
+            <ul style="list-style: none; padding: 0; margin-bottom: 20px;" id="week-mama-bullets">
+              <!-- JS Injected -->
+            </ul>
+
+            <h4 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 16px; color: var(--lavender-deep); margin-bottom: 10px;">Personal Week Reflection:</h4>
+            <textarea class="coquette-textarea" rows="4" placeholder="Write down how you felt this week, physical sensations, nesting urges, cravings, or magical movements..." id="week-personal-memo" oninput="saveCurrentWeekReflection()"></textarea>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- =======================================================================
+           PAGE 3: DOCTOR VISITS & CLINICAL MEMORIES
+           ======================================================================= -->
+      <section class="planner-page" id="page-doctor">
+        <div class="grid-2">
+          
+          <!-- New Appointment Form Card -->
+          <div class="coquette-card">
+            <h3 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; color: var(--lavender-dark); margin-bottom: 16px;">Log a Medical Appointment</h3>
+            
+            <div style="display: flex; flex-direction: column; gap: 12px;">
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+                <div style="display: flex; flex-direction: column;">
+                  <label style="font-size: 11px; font-weight: 500; margin-bottom: 4px;">Visit Date</label>
+                  <input type="date" id="doc-visit-date" class="coquette-input">
+                </div>
+                <div style="display: flex; flex-direction: column;">
+                  <label style="font-size: 11px; font-weight: 500; margin-bottom: 4px;">Time</label>
+                  <input type="time" id="doc-visit-time" class="coquette-input">
+                </div>
+              </div>
+
+              <div style="display: flex; flex-direction: column;">
+                <label style="font-size: 11px; font-weight: 500; margin-bottom: 4px;">Provider/Clinician Name</label>
+                <input type="text" id="doc-visit-provider" class="coquette-input" placeholder="e.g. Dr. Sterling">
+              </div>
+
+              <div style="display: flex; flex-direction: column;">
+                <label style="font-size: 11px; font-weight: 500; margin-bottom: 4px;">Type of Checkup</label>
+                <select id="doc-visit-type" class="coquette-select">
+                  <option value="OB Checkup">🤰 General OB Checkup</option>
+                  <option value="Ultrasound">⭐ Ultrasound Screening</option>
+                  <option value="Lab Work">🔬 Lab Work / Blood Tests</option>
+                  <option value="Postpartum">💗 Postpartum Mother Visit</option>
+                </select>
+              </div>
+
+              <div style="display: flex; flex-direction: column;">
+                <label style="font-size: 11px; font-weight: 500; margin-bottom: 4px;">Clincial Notes & Instructions</label>
+                <textarea id="doc-visit-notes" class="coquette-textarea" rows="3" placeholder="Blood pressure readings, test dates, upcoming ultrasound details..."></textarea>
+              </div>
+
+              <button class="coquette-btn" onclick="saveNewDoctorAppointment()">Commit to Medical Log 🏥</button>
+            </div>
+          </div>
+
+          <!-- Appointments List Folder -->
+          <div>
+            <h3 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; color: var(--lavender-dark); margin-bottom: 12px;">Logged Appointments</h3>
+            <div style="display: flex; flex-direction: column; gap: 15px;" id="doc-appointments-archive">
+              <!-- JS Injected dynamically -->
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Heartbeat / Ultrasound logs -->
+        <div class="grid-2" style="margin-top: 30px;">
+          <div class="coquette-card">
+            <h3 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; color: var(--lavender-dark); margin-bottom: 12px;">🩺 Little Heartbeat Records</h3>
+            <p style="font-size: 12.5px; color: var(--text-mid); margin-bottom: 16px;">Log your baby's heartbeat during checkups. The animated heart will pulse to match their real logged BPM.</p>
+            
+            <div style="display: flex; gap: 12px; align-items: center; margin-bottom: 20px;">
+              <input type="number" id="heart-bpm-input" class="coquette-input" placeholder="BPM e.g. 150" style="width: 130px;">
+              <button class="coquette-btn" onclick="saveBabyHeartbeatBpm()">Save BPM Record 💗</button>
+            </div>
+
+            <div style="text-align: center; padding: 20px 0;">
+              <span id="heartbeat-pulse-sphere" style="display: inline-block; font-size: 54px; animation: heartPulse 1.5s ease infinite;">❤️</span>
+              <div style="font-family: 'Josefin Sans', sans-serif; font-size: 12px; text-transform: uppercase; letter-spacing: 2px; margin-top: 10px;" id="heartbeat-bpm-label">BPM: NOT RECORDED YET</div>
+            </div>
+          </div>
+
+          <div class="coquette-card">
+            <h3 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; color: var(--lavender-dark); margin-bottom: 12px;">❓ Questions for Next Appointment</h3>
+            <div style="display: flex; gap: 10px; margin-bottom: 16px;">
+              <input type="text" id="doc-new-question" class="coquette-input" placeholder="e.g. Can I still drink herbal tea?" style="flex-grow: 1;">
+              <button class="coquette-btn" onclick="addDoctorQuestion()">Add</button>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 10px;" id="doctor-questions-checklist">
+              <!-- Custom check elements -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =======================================================================
+           PAGE 4: HEALTH & NUTRITION
+           ======================================================================= -->
+      <section class="planner-page" id="page-nutrition">
+        <div class="grid-2">
+          
+          <!-- Water & Vitamin Supplement tracker -->
+          <div class="coquette-card">
+            <h3 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; color: var(--lavender-dark); margin-bottom: 6px;">💧 Hydration Focus</h3>
+            <p style="font-size: 12px; color: var(--text-soft); margin-bottom: 16px;">Hydrating is essential for your amniotic fluid. Aim for 10 glasses daily:</p>
+            
+            <div class="water-tracker-row" id="hydration-drops-row">
+              <!-- JS populated drops SVG -->
+            </div>
+            <div style="text-align: center; margin-top: 10px; font-weight: 500; font-size: 13px;" id="hydration-sum-lbl">0 / 10 drops filled</div>
+
+            <h3 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; color: var(--lavender-dark); margin-top: 30px; margin-bottom: 12px;">💊 Prenatal Supplement Checklist</h3>
+            <div style="display: flex; flex-direction: column; gap: 10px;" id="supplements-checklist-box">
+              <!-- POPULATED BY JS -->
+            </div>
+          </div>
+
+          <!-- Daily Meal Log Planner -->
+          <div class="coquette-card">
+            <h3 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; color: var(--lavender-dark); margin-bottom: 12px;">🍲 Today's Nourishment Log</h3>
+            
+            <div style="display: flex; flex-direction: column; gap: 12px;">
+              <div>
+                <label style="font-size: 11px; font-weight: 500; color: var(--text-soft); text-transform: uppercase;">Breakfast (Focus: Protein + Complex Carbs)</label>
+                <textarea class="coquette-textarea" rows="2" id="nut-breakfast" oninput="saveDailyMeals()" placeholder="e.g. Oatmeal with berries, chia seeds, and greek yogurt"></textarea>
+              </div>
+              <div>
+                <label style="font-size: 11px; font-weight: 500; color: var(--text-soft); text-transform: uppercase;">Lunch (Focus: Leafy greens + iron-rich foods)</label>
+                <textarea class="coquette-textarea" rows="2" id="nut-lunch" oninput="saveDailyMeals()" placeholder="e.g. Spinach salad with grilled chicken and avocado"></textarea>
+              </div>
+              <div>
+                <label style="font-size: 11px; font-weight: 500; color: var(--text-soft); text-transform: uppercase;">Dinner (Focus: Calcium + Healthy Fats)</label>
+                <textarea class="coquette-textarea" rows="2" id="nut-dinner" oninput="saveDailyMeals()" placeholder="e.g. Baked salmon, sweet potatoes, and steamed broccoli"></textarea>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Cravings and Gentle Movement trackers -->
+        <div class="grid-2">
+          <div class="coquette-card">
+            <h3 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; color: var(--lavender-dark); margin-bottom: 12px;">🍓 Cravings Register</h3>
+            <div style="display: flex; gap: 10px; margin-bottom: 16px;">
+              <input type="text" id="new-craving-text" class="coquette-input" placeholder="e.g. Watermelon with lime juice..." style="flex-grow: 1;">
+              <button class="coquette-btn" onclick="addNewCraving()">Record Craving ✿</button>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 10px;" id="cravings-pill-box">
+              <!-- Injected dynamically -->
+            </div>
+          </div>
+
+          <div class="coquette-card">
+            <h3 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; color: var(--lavender-dark); margin-bottom: 12px;">🧘 Gentle Motherhood Movement</h3>
+            <p style="font-size: 12px; color: var(--text-mid); margin-bottom: 16px;">Celebrate your body's capabilities. Check what physical activities you enjoyed today:</p>
+            
+            <div style="display: flex; flex-direction: column; gap: 10px;" id="movement-checklist-box">
+              <!-- JS populates checkboxes -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =======================================================================
+           PAGE 5: LETTERS TO BABY
+           ======================================================================= -->
+      <section class="planner-page" id="page-letters">
+        <h2 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 24px; color: var(--lavender-dark); margin-bottom: 4px;">💌 Letters to Baby</h2>
+        <p style="font-size: 13px; color: var(--text-mid); margin-bottom: 24px;">Words written with deep tenderness that they will cherish forever when they grow up.</p>
+
+        <div class="grid-2">
+          
+          <!-- Stationery writing desk -->
+          <div class="stationery-line-card">
+            <div class="sidebar-quote" style="font-size: 12px; text-transform: uppercase; color: var(--text-muted); letter-spacing: 2px;" id="prompt-suggested-label">PROMPT SUGGESTION: "Tell them about the first time you felt them kick..."</div>
+            
+            <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 15px;">
+              <input type="text" id="letter-memory-title" class="coquette-input" placeholder="Give this letter a beautiful title..." style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; border: none; background: transparent; padding: 0;">
+              
+              <div class="stationery-paper">
+                <textarea class="stationery-textarea" id="letter-content-body" placeholder="Dear Little One,
+
+Today I am sitting near a sunny window, watching the golden light and thinking about how much I already love you..."></textarea>
+              </div>
+
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 10px;">
+                <button class="coquette-btn-gold coquette-btn" onclick="rotateLetterPrompt()">Next Suggestion Prompt ✦</button>
+                <button class="coquette-btn" onclick="saveLetterToStationery()">Seal & File Letter 🎀</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sealed Letter files -->
+          <div>
+            <h3 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; color: var(--lavender-dark); margin-bottom: 12px;">Sealed Letter Files</h3>
+            <div style="display: flex; flex-direction: column; gap: 12px;" id="sealed-letters-archive">
+              <!-- JS accordion items generated -->
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- =======================================================================
+           PAGE 6: BABY'S DAILY LOG
+           ======================================================================= -->
+      <section class="planner-page" id="page-babylog">
+        <h2 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 24px; color: var(--lavender-dark); margin-bottom: 4px;">🍼 Baby's Daily Log</h2>
+        <p style="font-size: 13px; color: var(--text-mid); margin-bottom: 24px;">Keep simple, gentle tracking of baby's feeding, sleep patterns, and daily health metrics.</p>
+
+        <div class="grid-3">
+          
+          <!-- Feeding Section -->
+          <div class="coquette-card">
+            <h3 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; color: var(--lavender-dark); margin-bottom: 10px;">🍼 Feeding Log</h3>
+            <div style="display: flex; gap: 8px; margin-bottom: 15px;">
+              <button class="coquette-btn" onclick="toggleFeedingType('breast')">Breast</button>
+              <button class="coquette-btn" onclick="toggleFeedingType('bottle')">Bottle</button>
+            </div>
+
+            <!-- Feed Inputs -->
+            <div style="display: flex; flex-direction: column; gap: 10px;" id="feeding-type-container">
+              <!-- Injected according to selection (default breast) -->
+            </div>
+
+            <div style="margin-top: 15px;">
+              <button class="coquette-btn-gold coquette-btn" onclick="saveFeedingEvent()">Record Feed ✿</button>
+            </div>
+
+            <!-- Feeding summaries -->
+            <div style="margin-top: 20px; border-top: 1px dashed var(--border-light); padding-top: 12px;" id="feeding-today-summary">
+              <!-- Summary of feeds today -->
+            </div>
+          </div>
+
+          <!-- Sleep Section -->
+          <div class="coquette-card">
+            <h3 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; color: var(--lavender-dark); margin-bottom: 12px;">😴 Sleeping log</h3>
+            
+            <div style="display: flex; flex-direction: column; gap: 12px;">
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                <div style="display: flex; flex-direction: column;">
+                  <label style="font-size: 11px;">Fell Asleep</label>
+                  <input type="time" id="sleep-start-time" class="coquette-input">
+                </div>
+                <div style="display: flex; flex-direction: column;">
+                  <label style="font-size: 11px;">Woke Up</label>
+                  <input type="time" id="sleep-end-time" class="coquette-input">
+                </div>
+              </div>
+              
+              <div style="display: flex; flex-direction: column;">
+                <label style="font-size: 11px; margin-bottom: 4px;">Sleep Type</label>
+                <select id="sleep-type-select" class="coquette-select">
+                  <option value="Nap">💤 Quick Nap</option>
+                  <option value="Night Sleep">🌙 Night Sleep</option>
+                </select>
+              </div>
+
+              <button class="coquette-btn" onclick="saveBabySleepEvent()">Record Sleep ✿</button>
+
+              <div style="margin-top: 15px; border-top: 1px dashed var(--border-light); padding-top: 12px;" id="sleep-today-summary">
+                <!-- Sleeping historical logs -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Diaper & Health Metrics -->
+          <div class="coquette-card">
+            <h3 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; color: var(--lavender-dark); margin-bottom: 12px;">💩 Diaper Tracker</h3>
+            
+            <div style="display: flex; gap: 10px; margin-bottom: 20px;">
+              <button class="coquette-btn" onclick="incrementDiaperTally('wet')" style="flex: 1;">💛 Wet</button>
+              <button class="coquette-btn" onclick="incrementDiaperTally('dirty')" style="flex: 1;">💩 Dirty</button>
+            </div>
+
+            <div style="text-align: center; padding: 15px 0; background-color: var(--white-warm); border-radius: var(--radius-md); border: 1px solid var(--border-light);">
+              <div style="font-size: 13.5px; color: var(--text-mid);" id="diaper-current-summary">Wet: 0 · Dirty: 0</div>
+              <div style="font-size: 11px; color: var(--text-soft); font-style: italic; margin-top: 4px;">Newborn targets: 6+ wet diapers/day</div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- =======================================================================
+           PAGE 7: MILESTONES
+           ======================================================================= -->
+      <section class="planner-page" id="page-milestones">
+        <h2 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 24px; color: var(--lavender-dark); margin-bottom: 4px;">⭐ Baby's Milestones</h2>
+        <p style="font-size: 13px; color: var(--text-mid); margin-bottom: 24px;">Every little first steps are the foundations of forever memories.</p>
+
+        <!-- Dynamic Milestone cards grid -->
+        <div class="grid-3" id="milestones-card-grid">
+          <!-- Populated from milestone data objects dynamically inside JS -->
+        </div>
+      </section>
+
+      <!-- =======================================================================
+           PAGE 8: SLEEP SCHEDULE
+           ======================================================================= -->
+      <section class="planner-page" id="page-sleep">
+        <div class="grid-2">
+          
+          <!-- Sample Schedule guidelines -->
+          <div class="coquette-card">
+            <h3 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; color: var(--lavender-dark); margin-bottom: 10px;">📋 Sleep Schedules by Age</h3>
+            <p style="font-size: 12.5px; color: var(--text-mid); margin-bottom: 16px;">Select baby's age range to view evidence-based sleep models:</p>
+            
+            <select class="coquette-select" onchange="updateSuggestedSleepTimeline(this.value)" style="width: 100%; margin-bottom: 20px;">
+              <option value="Newborn">Newborn (0 - 3 Months)</option>
+              <option value="Infant">Infant (3 - 6 Months)</option>
+              <option value="Older">Older Infant (6 - 12 Months)</option>
+            </select>
+
+            <div style="display: flex; flex-direction: column; gap: 12px;" id="suggested-sleep-steps">
+              <!-- Populated dynamic timeline blocks -->
+            </div>
+          </div>
+
+          <!-- Compassionate Mama Support checkin -->
+          <div class="coquette-card" style="border: 1px solid var(--gold-soft); background-color: var(--white-warm);">
+            <div style="text-align: center; margin-bottom: 15px;">
+              <span style="font-size: 40px; animation: moonGlow 3s ease-in-out infinite; display: inline-block;">🌙</span>
+            </div>
+            <h3 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; color: var(--gold-deep); text-align: center; margin-bottom: 12px;">A Note of Compassion for Mama</h3>
+            <p style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 15px; color: var(--gold-deep); line-height: 1.6; text-align: center;">
+              "Sleep deprivation is hard. Please offer yourself radical grace and tenderness. This exhausting phase is temporary, and you are doing an extraordinary job."
+            </p>
+            
+            <div style="margin-top: 24px; border-top: 1px dashed var(--gold-soft); padding-top: 16px;">
+              <label style="font-size: 12px; font-weight: 500; display: block; margin-bottom: 6px;">How many hours did YOU sleep last night, mama?</label>
+              <input type="number" id="mama-sleep-input" class="coquette-input" style="width: 100%;" placeholder="e.g. 5 hours" onchange="updateGenericUIField('mama_sleep_hrs', this.value)">
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- =======================================================================
+           PAGE 9: POSTPARTUM CARE COMPASSION CENTER
+           ======================================================================= -->
+      <section class="planner-page" id="page-postpartum">
+        <h2 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 24px; color: var(--lavender-dark); margin-bottom: 4px;">💗 Postpartum Care Center</h2>
+        <p style="font-size: 13px; color: var(--text-mid); margin-bottom: 24px;">Taking beautiful, validating care of yourself is taking care of your baby.</p>
+
+        <div class="grid-2">
+          
+          <!-- Emotional Wellness Validation -->
+          <div class="coquette-card">
+            <h3 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; color: var(--lavender-dark); margin-bottom: 6px;">Emotional Self-Check</h3>
+            <p style="font-size: 12px; color: var(--text-soft); margin-bottom: 16px;">Honor your true emotions, mama. Select what fits best today:</p>
+            
+            <div class="emotion-level-row" id="postpartum-feelings-box">
+              <div class="emotion-level-pill" onclick="selectPostpartumFeeling(this, 'joyful')">
+                <span>💗 Joyful & Connected</span>
+                <span>✿</span>
+              </div>
+              <div class="emotion-level-pill" onclick="selectPostpartumFeeling(this, 'flowing')">
+                <span>🌸 Flowing with the day</span>
+                <span>✿</span>
+              </div>
+              <div class="emotion-level-pill" onclick="selectPostpartumFeeling(this, 'managing')">
+                <span>😌 Managing, one breath at a time</span>
+                <span>✿</span>
+              </div>
+              <div class="emotion-level-pill" onclick="selectPostpartumFeeling(this, 'struggling')">
+                <span>😢 Struggling today — and that's okay</span>
+                <span>✿</span>
+              </div>
+            </div>
+
+            <!-- Validation response message conditional -->
+            <div style="margin-top: 20px; padding: 15px; border-radius: var(--radius-md); background-color: var(--blush-pale); display: none;" id="emotion-support-response-card">
+              <p style="font-size: 13px; color: var(--blush-deep); font-style: italic; line-height: 1.5;"></p>
+            </div>
+          </div>
+
+          <!-- Box Breathing calming exercise tool -->
+          <div class="coquette-card">
+            <h3 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; color: var(--lavender-dark); margin-bottom: 6px;">🌬️ Postpartum Calming Sanctuary</h3>
+            <p style="font-size: 12.5px; color: var(--text-mid); margin-bottom: 20px;">Use this 4-4-4-4 Box Breathing tool to regulate your nervous system when feeling overwhelmed.</p>
+            
+            <div class="calm-breath-sphere" id="calm-breath-bubble">Begin Quietly</div>
+
+            <div style="display: flex; gap: 12px; justify-content: center; margin-top: 20px;">
+              <button class="coquette-btn" onclick="startCompassionateBreathing()">Start Session</button>
+              <button class="coquette-btn-gold coquette-btn" onclick="stopCompassionateBreathing()">Stop</button>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- =======================================================================
+           PAGE 10: PREGNANCY JOURNAL
+           ======================================================================= -->
+      <section class="planner-page" id="page-journal">
+        <h2 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 24px; color: var(--lavender-dark); margin-bottom: 4px;">📖 Pregnancy Journal</h2>
+        <p style="font-size: 13px; color: var(--text-mid); margin-bottom: 24px;">Document the magical milestones, baby shower secrets, and nursery preparations.</p>
+
+        <div class="journal-split-layout">
+          
+          <!-- Entries sidebar -->
+          <div>
+            <button class="coquette-btn" onclick="createNewJournalEntry()" style="width: 100%; margin-bottom: 15px;">+ Fresh Journal Page ✿</button>
+            <div class="journal-sidebar-entries" id="journal-sidebar-box">
+              <!-- Populated via JS -->
+            </div>
+          </div>
+
+          <!-- Editor stationery panel -->
+          <div class="coquette-card">
+            <div style="display: flex; flex-direction: column; gap: 15px;">
+              <input type="text" id="journal-active-title" class="coquette-input" style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 22px; border: none; background: transparent; padding: 0;" placeholder="Give this memory a title...">
+              
+              <textarea class="coquette-textarea" id="journal-active-body" rows="12" placeholder="This is your sacred space. Detail your hopes, your beautiful expectations, and baby's first kicks..."></textarea>
+              
+              <div style="display: flex; justify-content: flex-end;">
+                <button class="coquette-btn" onclick="saveActiveJournalEntry()">Save Entry ✿</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- =======================================================================
+           PAGE 11: BABY BOOK KEEPSAKE DETAILS
+           ======================================================================= -->
+      <section class="planner-page" id="page-babybook">
+        <div class="coquette-card" style="margin-bottom: 30px;">
+          <h2 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 24px; color: var(--lavender-dark); margin-bottom: 6px;">🎀 Baby's Keepsake Details</h2>
+          <p style="font-size: 13px; color: var(--text-mid); margin-bottom: 20px;">Record baby's birth details to create a beautiful heirloom keepsake record.</p>
+
+          <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin-bottom: 20px;">
+            <div style="display: flex; flex-direction: column;">
+              <label style="font-size: 11px; margin-bottom: 4px;">Birth Date</label>
+              <input type="date" id="book-birth-date" class="coquette-input" onchange="saveBabyBookDetails()">
+            </div>
+            <div style="display: flex; flex-direction: column;">
+              <label style="font-size: 11px; margin-bottom: 4px;">Birth Time</label>
+              <input type="time" id="book-birth-time" class="coquette-input" onchange="saveBabyBookDetails()">
+            </div>
+            <div style="display: flex; flex-direction: column;">
+              <label style="font-size: 11px; margin-bottom: 4px;">Birth Weight</label>
+              <input type="text" id="book-birth-weight" class="coquette-input" placeholder="e.g. 7 lbs 4 oz" onchange="saveBabyBookDetails()">
+            </div>
+          </div>
+
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+            <div style="display: flex; flex-direction: column;">
+              <label style="font-size: 11px; margin-bottom: 4px;">Birth Location</label>
+              <input type="text" id="book-birth-location" class="coquette-input" placeholder="e.g. Rosewood Hospital" onchange="saveBabyBookDetails()">
+            </div>
+            <div style="display: flex; flex-direction: column;">
+              <label style="font-size: 11px; margin-bottom: 4px;">Eye Color</label>
+              <input type="text" id="book-birth-eyes" class="coquette-input" placeholder="e.g. Dark Blue" onchange="saveBabyBookDetails()">
+            </div>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="coquette-card">
+            <h3 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; color: var(--lavender-dark); margin-bottom: 12px;">The First Days</h3>
+            <textarea class="coquette-textarea" id="book-first-days" rows="5" placeholder="Describe baby's first night home, their first visitors, and how your life changed instantly..." onchange="saveBabyBookDetails()"></textarea>
+          </div>
+
+          <div class="coquette-card">
+            <h3 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; color: var(--lavender-dark); margin-bottom: 12px;">Wishes & Promises</h3>
+            <textarea class="coquette-textarea" id="book-wishes" rows="5" placeholder="I promise to always protect your wonder, and to love you unconditionally..." onchange="saveBabyBookDetails()"></textarea>
+          </div>
+        </div>
+      </section>
+
+      <!-- =======================================================================
+           PAGE 12: GRATITUDE JAR SUMMARY
+           ======================================================================= -->
+      <section class="planner-page" id="page-gratitude">
+        <div class="grid-2">
+          
+          <!-- Gratitude list builder -->
+          <div class="coquette-card">
+            <h3 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; color: var(--lavender-dark); margin-bottom: 12px;">🌟 Record Daily Gratitudes</h3>
+            <p style="font-size: 12.5px; color: var(--text-mid); margin-bottom: 16px;">Write down small moments of magic, support, or recovery to fill your visual gratitude jar.</p>
+            
+            <div style="display: flex; flex-direction: column; gap: 12px;">
+              <div style="display: flex; gap: 10px; align-items: center;">
+                <span style="font-size: 18px;">✿</span>
+                <input type="text" id="grat-line-input" class="coquette-input" placeholder="Today I am deeply grateful for..." style="flex-grow: 1;">
+                <button class="coquette-btn" onclick="saveNewGratitudeJarEntry()">Save ✿</button>
+              </div>
+
+              <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 15px;" id="saved-gratitude-list">
+                <!-- Logged entries -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Visual Gratitude Jar -->
+          <div class="coquette-card" style="text-align: center;">
+            <h3 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; color: var(--lavender-dark); margin-bottom: 10px;">Your Gratitude Jar</h3>
+            <p style="font-size: 12px; color: var(--text-muted);">Watch your blessings multiply visually as you log more memories.</p>
+            
+            <div class="grat-jar-container">
+              <svg class="grat-jar-svg" viewBox="0 0 100 150">
+                <!-- Jar Rim and Neck -->
+                <rect x="35" y="10" width="30" height="8" rx="2" fill="none" stroke="var(--border)" stroke-width="2"/>
+                <path d="M38,18 L38,24 Q38,28 30,30 L15,40 Q10,43 10,50 L10,130 Q10,140 20,140 L80,140 Q90,140 90,130 L90,50 Q90,43 85,40 L70,30 Q62,28 62,24 L62,18 Z" fill="none" stroke="var(--border)" stroke-width="2"/>
+                
+                <!-- Internal dynamic filling segment -->
+                <path id="jar-liquid-fill" class="grat-jar-fill" d="M 12 110 L 12 132 Q 12 138 20 138 L 80 138 Q 88 138 88 132 L 88 110 Z"/>
+              </svg>
+            </div>
+
+            <div style="font-family: 'Josefin Sans', sans-serif; font-size: 11.5px; text-transform: uppercase; letter-spacing: 2.5px; color: var(--lavender-deep);" id="grat-count-summary">0 Blessings recorded</div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- =========================================================================
+       9. COMPREHENSIVE JAVASCRIPT STATE CONTROLLER
+       ========================================================================= -->
+  <script>
+    // Complete 42-week growth & development database
+    const babyGrowthDatabase = {
+      4: { size: "Poppy Seed", length: "0.04 in", weight: "<1 oz", emoji: "🌱",
+           baby: ["Blastocyst is fully implanted in uterine wall", "Cell division occurs rapidly", "Placenta starts structural development"],
+           mama: ["Missing menstrual cycle", "Extremely early physical symptoms", "Mild cramping/spotting possible"] },
+      8: { size: "Raspberry", length: "0.63 in", weight: "0.04 oz", emoji: "🫐",
+           baby: ["Webbed fingers and toes are forming", "Baby's heart is beating regularly", "Neural pathways begin forming"],
+           mama: ["Early morning fatigue & nausea", "Increased baseline urination", "Slight breast sensitivity and size changes"] },
+      12: { size: "Lime", length: "2.1 in", weight: "0.49 oz", emoji: "🫒",
+            baby: ["Fingernails and toenails are developing", "Reflexes are beginning to trigger", "Kidneys are active and functioning"],
+            mama: ["Decrease in morning sickness", "Visible clear pelvic widening", "Energy levels begin rebounding"] },
+      16: { size: "Avocado", length: "4.6 in", weight: "3.53 oz", emoji: "🥑",
+            baby: ["Eyes and ears are in their final spots", "Sucking reflexes are developing", "Skeleton is hardening"],
+            mama: ["Slight baby bump is showing", "Pregnancy glow becomes visible", "Appetite returns fully"] },
+      20: { size: "Banana", length: "10.2 in", weight: "10.6 oz", emoji: "🍌",
+            baby: ["Baby's hearing is active and sharp", "Lanugo hair covers baby's body", "Digestive systems are maturing"],
+            mama: ["First kicks can be felt (quickening)", "Need for side-sleeping comfort", "Occasional mild back pain"] },
+      24: { size: "Corn Cob", length: "11.8 in", weight: "1.32 lbs", emoji: "🌽",
+            baby: ["Taste buds are fully formed", "Lungs begin forming surfactant", "Sleep-wake cycles establish"],
+            mama: ["Stretch marks may start to appear", "Mild Braxton Hicks contractions", "Balance shifts slightly"] },
+      28: { size: "Eggplant", length: "14.8 in", weight: "2.22 lbs", emoji: "🍆",
+            baby: ["Baby can open and close their eyes", "Brain develops rapid connections", "Lungs can breathe air now"],
+            mama: ["Shortness of breath as baby grows", "Mild swelling in ankles and hands", "Sleep becomes more challenging"] },
+      32: { size: "Butternut Squash", length: "16.7 in", weight: "3.75 lbs", emoji: "🎃",
+            baby: ["Baby starts turning head-down", "Skin is becoming smooth and soft", "Bones are fully developed"],
+            mama: ["Heartburn or acid reflux is common", "Pelvic pressure increases", "Nesting instincts kick in"] },
+      36: { size: "Honeydew Melon", length: "18.7 in", weight: "5.78 lbs", emoji: "🍈",
+            baby: ["Baby's immune system is strong", "Lungs are almost fully mature", "Gaining about 0.5 lbs a week"],
+            mama: ["Baby drops lower into pelvis (lightening)", "Frequent bathroom visits return", "Fatigue starts showing"] },
+      40: { size: "Small Pumpkin", length: "20.2 in", weight: "7.63 lbs", emoji: "🎃",
+            baby: ["Baby is fully mature and ready", "Vernix coating is mostly gone", "Fingernails reach past fingertips"],
+            mama: ["Contractions may begin anytime", "Intense anticipation and excitement", "Nesting instinct peaking"] }
+    };
+
+    // Generic state holder
+    const AppState = {
+      activePage: 'dashboard',
+      mamaName: 'Mama',
+      babyNickname: 'Little One',
+      dueDate: '',
+      currentWeekSelected: 28,
+      doctorVisits: [],
+      babyBpm: null,
+      babyFeedType: 'breast',
+      babyFeedLogs: [],
+      babySleepLogs: [],
+      babyDiaperWet: 0,
+      babyDiaperDirty: 0,
+      gratitudeLines: [],
+      journalEntries: [
+        { id: 1, title: 'When I saw the positive lines', week: 4, text: 'It was a cold Tuesday morning when I saw those beautiful pink lines. My heart skipped a beat...' }
+      ],
+      activeJournalEntryId: null,
+      supportVillage: [],
+      weeklyWaterCups: 0,
+      milestones: [
+        { id: 'm1', name: 'First Smile 😊', category: 'First Month', achieved: false, date: '', desc: 'Gave a sweet, reflexive smile during sleep' },
+        { id: 'm2', name: 'First Laugh 😄', category: '1-3 Months', achieved: false, date: '', desc: 'Laughed out loud while tickled' },
+        { id: 'm3', name: 'Rolled Over 🔄', category: '3-6 Months', achieved: false, date: '', desc: 'Rolled from back to tummy successfully' },
+        { id: 'm4', name: 'First Solid Foods 🥕', category: '6-9 Months', achieved: false, date: '', desc: 'Loved the sweet potato puree!' },
+        { id: 'm5', name: 'First Steps 👣', category: '9-12 Months', achieved: false, date: '', desc: 'Took three unassisted steps towards daddy' }
+      ],
+      lettersToBaby: [
+        { id: 1, title: 'My Dreams For You', week: 16, text: 'I dream of showing you the ocean, the trees, and reading you bedtime stories. You are already so loved.' }
+      ],
+      currentLetterPromptIndex: 0,
+      letterPrompts: [
+        "Describe the first time you felt baby kick...",
+        "What are you most excited to show your baby?",
+        "How did you feel when you saw the positive lines?",
+        "What kind of nursery setup are you planning?",
+        "What names are you considering and why?"
+      ],
+      calmBreathingInterval: null,
+      calmBreathingPhase: 0
+    };
+
+    // =========================================================================
+    // ONLOAD ENGINE & STATE RECOVERY
+    // =========================================================================
+    window.addEventListener('load', () => {
+      recoverLocalStorageData();
+      updateDynamicDateDisplays();
+      buildWeekSelectorRibbon();
+      refreshActiveWeekDetails();
+      renderSupplementsChecklist();
+      renderMovementChecklist();
+      renderDoctorVisits();
+      renderDoctorQuestions();
+      renderCravingsPills();
+      renderWaterDrops();
+      renderLettersArchive();
+      renderJournalSidebar();
+      renderMilestones();
+      updateSuggestedSleepTimeline('Newborn');
+      renderGratitudeJar();
+      
+      // Init background canvas animation loops
+      initAmbientCanvas();
+
+      // Launch typewriter welcome subtitles
+      initTypewriterSubtitles();
+    });
+
+    function recoverLocalStorageData() {
+      if (localStorage.getItem('bloom_baby_state_save_v1')) {
+        const saved = JSON.parse(localStorage.getItem('bloom_baby_state_save_v1'));
+        AppState.mamaName = saved.mamaName || 'Mama';
+        AppState.babyNickname = saved.babyNickname || 'Little One';
+        AppState.dueDate = saved.dueDate || '';
+        AppState.doctorVisits = saved.doctorVisits || [];
+        AppState.babyBpm = saved.babyBpm || null;
+        AppState.babyFeedLogs = saved.babyFeedLogs || [];
+        AppState.babySleepLogs = saved.babySleepLogs || [];
+        AppState.babyDiaperWet = saved.babyDiaperWet || 0;
+        AppState.babyDiaperDirty = saved.babyDiaperDirty || 0;
+        AppState.gratitudeLines = saved.gratitudeLines || [];
+        AppState.journalEntries = saved.journalEntries || AppState.journalEntries;
+        AppState.milestones = saved.milestones || AppState.milestones;
+        AppState.lettersToBaby = saved.lettersToBaby || AppState.lettersToBaby;
+
+        // Hide Onboarding card if already completed
+        if (saved.dueDate) {
+          document.getElementById('onboarding-setup-box').style.display = 'none';
+          document.getElementById('cover-personalized-reveal').style.display = 'block';
+          document.getElementById('personalized-baby-message').innerText = `For little ${AppState.babyNickname} ✿`;
+        }
+      }
+      refreshHeaderOnboardingDisplay();
+    }
+
+    function saveStateToLocalStorage() {
+      localStorage.setItem('bloom_baby_state_save_v1', JSON.stringify({
+        mamaName: AppState.mamaName,
+        babyNickname: AppState.babyNickname,
+        dueDate: AppState.dueDate,
+        doctorVisits: AppState.doctorVisits,
+        babyBpm: AppState.babyBpm,
+        babyFeedLogs: AppState.babyFeedLogs,
+        babySleepLogs: AppState.babySleepLogs,
+        babyDiaperWet: AppState.babyDiaperWet,
+        babyDiaperDirty: AppState.babyDiaperDirty,
+        gratitudeLines: AppState.gratitudeLines,
+        journalEntries: AppState.journalEntries,
+        milestones: AppState.milestones,
+        lettersToBaby: AppState.lettersToBaby
+      }));
+    }
+
+    function updateGenericUIField(key, value) {
+      localStorage.setItem(`bloom_baby_generic_${key}`, value);
+    }
+
+    function getGenericUIField(key, defaultVal) {
+      return localStorage.getItem(`bloom_baby_generic_${key}`) || defaultVal;
+    }
+
+    // =========================================================================
+    // COQUETTE NAVIGATION ENGINE
+    // =========================================================================
+    function navigate(pageId) {
+      const allPages = document.querySelectorAll('.planner-page');
+      allPages.forEach(p => p.classList.remove('active'));
+
+      const activePage = document.getElementById(`page-${pageId}`);
+      if (activePage) {
+        activePage.classList.add('active');
+        AppState.activePage = pageId;
+        
+        // Update top breadcrumbs
+        document.getElementById('app-breadcrumb').innerText = `BLOOM & BABY ✿ ${pageId.toUpperCase()}`;
+      }
+
+      // Sync active state indicators on sidebar
+      const allNavs = document.querySelectorAll('.nav-item');
+      allNavs.forEach(nav => {
+        nav.classList.remove('active');
+        if (nav.getAttribute('onclick').includes(pageId)) {
+          nav.classList.add('active');
+        }
+      });
+
+      // Collapse overlay navigation menu on mobile devices
+      document.getElementById('app-sidebar').classList.remove('mobile-open');
+    }
+
+    function dismissCover() {
+      document.getElementById('cover-screen').classList.add('dismissed');
+    }
+
+    function toggleSidebar() {
+      document.getElementById('app-sidebar').classList.toggle('mobile-open');
+    }
+
+    // =========================================================================
+    // ONBOARDING ENGINE
+    // =========================================================================
+    function saveMamaOnboarding() {
+      const mama = document.getElementById('onboard-mama-name').value.trim();
+      const baby = document.getElementById('onboard-baby-name').value.trim();
+      const due = document.getElementById('onboard-due-date').value;
+
+      if (mama) AppState.mamaName = mama;
+      if (baby) AppState.babyNickname = baby;
+      if (due) AppState.dueDate = due;
+
+      saveStateToLocalStorage();
+      refreshHeaderOnboardingDisplay();
+      
+      // Slide away Setup box smoothly
+      document.getElementById('onboarding-setup-box').style.display = 'none';
+      triggerCanvasSparksCenter();
+    }
+
+    function refreshHeaderOnboardingDisplay() {
+      document.getElementById('onboarding-welcome-name').innerText = `Hello, ${AppState.mamaName} ✿`;
+      
+      // Calculate due date countdown elements if exists
+      if (AppState.dueDate) {
+        const diffMs = new Date(AppState.dueDate) - new Date();
+        const diffDays = Math.max(Math.ceil(diffMs / (1000 * 60 * 60 * 24)), 0);
+        
+        // Approx week calculation
+        const passedWeeks = Math.max(40 - Math.ceil(diffDays / 7), 1);
+        AppState.currentWeekSelected = passedWeeks;
+        
+        document.getElementById('dash-weeks-pill').innerText = passedWeeks;
+        document.getElementById('dash-days-count').innerText = diffDays;
+        
+        const trimesterText = passedWeeks <= 12 ? 'First' : (passedWeeks <= 26 ? 'Second' : 'Third');
+        document.getElementById('dash-trimester-pill').innerText = trimesterText;
+        document.getElementById('sidebar-countdown-indicator').innerText = `Week ${passedWeeks} Along`;
+      }
+    }
+
+    function updateDynamicDateDisplays() {
+      const dateOptions = { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' };
+      const currentFullDate = new Date();
+      document.getElementById('desktop-date-pill').innerText = currentFullDate.toLocaleDateString('en-US', dateOptions);
+    }
+
+    // =========================================================================
+    // WEEK SELECTOR & BABY GROWTH DATABASE (PAGE 2)
+    // =========================================================================
+    function buildWeekSelectorRibbon() {
+      const parent = document.getElementById('week-scroll-container');
+      parent.innerHTML = '';
+      
+      const weeks = [4, 8, 12, 16, 20, 24, 28, 32, 36, 40];
+      weeks.forEach(w => {
+        const pill = document.createElement('div');
+        pill.className = `week-scroll-pill ${w === AppState.currentWeekSelected ? 'active' : ''}`;
+        pill.innerText = `Week ${w}`;
+        pill.setAttribute('onclick', `selectSpecificWeek(${w}, this)`);
+        parent.appendChild(pill);
+      });
+    }
+
+    function selectSpecificWeek(week, pillEl) {
+      AppState.currentWeekSelected = week;
+      document.querySelectorAll('.week-scroll-pill').forEach(p => p.classList.remove('active'));
+      pillEl.classList.add('active');
+      refreshActiveWeekDetails();
+    }
+
+    function refreshActiveWeekDetails() {
+      const data = babyGrowthDatabase[AppState.currentWeekSelected];
+      if (!data) return;
+
+      document.getElementById('week-growth-emoji').innerText = data.emoji;
+      document.getElementById('week-growth-title').innerText = data.size;
+      document.getElementById('week-growth-specs').innerText = `Length: ~${data.length} · Weight: ~${data.weight}`;
+
+      // Populate developmental bullets
+      const babyList = document.getElementById('week-baby-bullets');
+      babyList.innerHTML = '';
+      data.baby.forEach(b => {
+        const bullet = document.createElement('li');
+        bullet.style.fontSize = '13.5px';
+        bullet.style.marginBottom = '8px';
+        bullet.innerHTML = `🌸 <span style="color: var(--text-dark);">${b}</span>`;
+        babyList.appendChild(bullet);
+      });
+
+      // Populate mama changes bullets
+      const mamaList = document.getElementById('week-mama-bullets');
+      mamaList.innerHTML = '';
+      data.mama.forEach(m => {
+        const bullet = document.createElement('li');
+        bullet.style.fontSize = '13.5px';
+        bullet.style.marginBottom = '8px';
+        bullet.innerHTML = `⭐ <span style="color: var(--text-dark);">${m}</span>`;
+        mamaList.appendChild(bullet);
+      });
+
+      // Recover personal week reflection
+      document.getElementById('week-personal-memo').value = getGenericUIField(`week_reflection_${AppState.currentWeekSelected}`, '');
+    }
+
+    function saveCurrentWeekReflection() {
+      const val = document.getElementById('week-personal-memo').value;
+      updateGenericUIField(`week_reflection_${AppState.currentWeekSelected}`, val);
+    }
+
+    // =========================================================================
+    // HEALTH & SUPPLEMENTS (PAGE 4)
+    // =========================================================================
+    const supplementsList = ["Prenatal Multi-Vitamin 💊", "Folic Acid & Iron supplement", "Vitamin D3 structural drop", "DHA/Omega-3 brain support"];
+    function renderSupplementsChecklist() {
+      const parent = document.getElementById('supplements-checklist-box');
+      parent.innerHTML = '';
+      supplementsList.forEach((supp, idx) => {
+        const isChecked = getGenericUIField(`supp_check_${idx}`, 'false') === 'true';
+        const label = document.createElement('label');
+        label.className = 'coquette-checkbox';
+        label.innerHTML = `
+          <input type="checkbox" id="supp_check_${idx}" ${isChecked ? 'checked' : ''} onchange="saveGenericCheckbox('supp_check_${idx}', this)">
+          <span class="checkmark"></span>
+          <span class="checkbox-label">${supp}</span>
+        `;
+        parent.appendChild(label);
+      });
+    }
+
+    const gentleMovements = ["Prenatal Yoga Stretch 🧘", "15-minute gentle stroll 🚶", "Pelvic floor exercises", "Rest day validation 🌸"];
+    function renderMovementChecklist() {
+      const parent = document.getElementById('movement-checklist-box');
+      parent.innerHTML = '';
+      gentleMovements.forEach((mov, idx) => {
+        const isChecked = getGenericUIField(`mov_check_${idx}`, 'false') === 'true';
+        const label = document.createElement('label');
+        label.className = 'coquette-checkbox';
+        label.innerHTML = `
+          <input type="checkbox" id="mov_check_${idx}" ${isChecked ? 'checked' : ''} onchange="saveGenericCheckbox('mov_check_${idx}', this)">
+          <span class="checkmark"></span>
+          <span class="checkbox-label">${mov}</span>
+        `;
+        parent.appendChild(label);
+      });
+    }
+
+    function saveGenericCheckbox(id, el) {
+      updateGenericUIField(id, el.checked);
+      if (el.checked) {
+        launchSparkleConfetti(el);
+      }
+    }
+
+    function saveDailyMeals() {
+      updateGenericUIField('nut_breakfast', document.getElementById('nut-breakfast').value);
+      updateGenericUIField('nut_lunch', document.getElementById('nut-lunch').value);
+      updateGenericUIField('nut_dinner', document.getElementById('nut-dinner').value);
+    }
+
+    // Water tracker drops visual
+    function renderWaterDrops() {
+      const parent = document.getElementById('hydration-drops-row');
+      parent.innerHTML = '';
+      const filledCount = parseInt(getGenericUIField('hydration_count', '0'));
+      
+      for (let i = 1; i <= 10; i++) {
+        const isFilled = i <= filledCount;
+        const drop = document.createElement('div');
+        drop.innerHTML = `
+          <svg class="water-drop-svg ${isFilled ? 'filled' : ''}" width="30" height="42" viewBox="0 0 30 42" onclick="fillWaterDrop(${i})">
+            <path d="M15,3 Q15,3 27,25 A12,12 0 0,1 3,25 Z" fill="none" stroke="var(--border)" stroke-width="1.5"/>
+            <path class="water-drop-fill" d="M15,4 Q15,4 25.5,25 A10.5,10.5 0 0,1 4.5,25 Z"/>
+          </svg>
+        `;
+        parent.appendChild(drop);
+      }
+      document.getElementById('hydration-sum-lbl').innerText = `${filledCount} / 10 drops filled`;
+    }
+
+    function fillWaterDrop(index) {
+      updateGenericUIField('hydration_count', index);
+      renderWaterDrops();
+      
+      const activeDrop = document.querySelectorAll('.water-drop-svg')[index-1];
+      launchSparkleConfetti(activeDrop);
+    }
+
+    // Cravings array state
+    function renderCravingsPills() {
+      const parent = document.getElementById('cravings-pill-box');
+      parent.innerHTML = '';
+      
+      const rawCravings = getGenericUIField('cravings_list_raw', 'Watermelon 🍉,Dark Chocolate 🍫');
+      const list = rawCravings.split(',').filter(item => item.trim() !== '');
+      
+      list.forEach(item => {
+        const pill = document.createElement('span');
+        pill.className = 'coquette-btn';
+        pill.innerText = item;
+        parent.appendChild(pill);
+      });
+    }
+
+    function addNewCraving() {
+      const input = document.getElementById('new-craving-text');
+      const val = input.value.trim();
+      if (!val) return;
+
+      let raw = getGenericUIField('cravings_list_raw', 'Watermelon 🍉,Dark Chocolate 🍫');
+      raw = raw ? `${raw},${val}` : val;
+      updateGenericUIField('cravings_list_raw', raw);
+      
+      input.value = '';
+      renderCravingsPills();
+    }
+
+    // =========================================================================
+    // CLINICAL DOCTOR VISITS (PAGE 3)
+    // =========================================================================
+    function saveNewDoctorAppointment() {
+      const date = document.getElementById('doc-visit-date').value;
+      const time = document.getElementById('doc-visit-time').value;
+      const provider = document.getElementById('doc-visit-provider').value.trim();
+      const type = document.getElementById('doc-visit-type').value;
+      const notes = document.getElementById('doc-visit-notes').value.trim();
+
+      if (!date || !provider) {
+        alert('Please fill in appointment date and clinician name 🌸');
+        return;
+      }
+
+      const newVisit = {
+        id: Date.now(),
+        date: date,
+        time: time,
+        provider: provider,
+        type: type,
+        notes: notes
+      };
+
+      AppState.doctorVisits.push(newVisit);
+      saveStateToLocalStorage();
+      renderDoctorVisits();
+      
+      // Clear inputs
+      document.getElementById('doc-visit-date').value = '';
+      document.getElementById('doc-visit-provider').value = '';
+      document.getElementById('doc-visit-notes').value = '';
+      
+      triggerCanvasSparksCenter();
+    }
+
+    function renderDoctorVisits() {
+      const parent = document.getElementById('doc-appointments-archive');
+      parent.innerHTML = '';
+
+      if (AppState.doctorVisits.length === 0) {
+        parent.innerHTML = `<div style="font-size: 13px; color: var(--text-muted); font-style: italic;">No appointments logged yet...</div>`;
+        return;
+      }
+
+      // Sort chronological
+      AppState.doctorVisits.sort((a,b) => new Date(a.date) - new Date(b.date));
+
+      AppState.doctorVisits.forEach(visit => {
+        const card = document.createElement('div');
+        card.className = 'coquette-card';
+        card.style.borderLeft = '3px solid var(--lavender-main)';
+        card.innerHTML = `
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
+            <span style="font-family: 'Playfair Display', serif; font-style: italic; font-weight: 500; font-size: 16px; color: var(--lavender-dark);">${visit.date} (${visit.time})</span>
+            <span class="coquette-btn" style="font-size: 9px; padding: 4px 10px;">${visit.type}</span>
+          </div>
+          <div style="font-weight: 500; font-size: 13.5px;">With: ${visit.provider}</div>
+          <p style="font-size: 12px; color: var(--text-mid); margin-top: 6px;">${visit.notes || 'No instructions logged'}</p>
+          <div style="display: flex; justify-content: flex-end; margin-top: 10px;">
+            <button class="coquette-btn" onclick="deleteDoctorAppointment(${visit.id})" style="font-size: 8px; padding: 3px 8px; border-color: transparent;">Delete</button>
+          </div>
+        `;
+        parent.appendChild(card);
+      });
+      document.getElementById('dash-visits-count').innerText = AppState.doctorVisits.length;
+    }
+
+    function deleteDoctorAppointment(id) {
+      AppState.doctorVisits = AppState.doctorVisits.filter(v => v.id !== id);
+      saveStateToLocalStorage();
+      renderDoctorVisits();
+    }
+
+    // Questions checklist for doctors
+    function renderDoctorQuestions() {
+      const parent = document.getElementById('doctor-questions-checklist');
+      parent.innerHTML = '';
+      
+      const rawQs = getGenericUIField('doc_questions_raw', 'Best exercise to prepare for birth?,When should I take vitamin D?');
+      const list = rawQs.split(',').filter(item => item.trim() !== '');
+
+      list.forEach((q, idx) => {
+        const isChecked = getGenericUIField(`doc_q_check_${idx}`, 'false') === 'true';
+        const label = document.createElement('label');
+        label.className = 'coquette-checkbox';
+        label.innerHTML = `
+          <input type="checkbox" id="doc_q_check_${idx}" ${isChecked ? 'checked' : ''} onchange="saveGenericCheckbox('doc_q_check_${idx}', this)">
+          <span class="checkmark"></span>
+          <span class="checkbox-label">${q}</span>
+        `;
+        parent.appendChild(label);
+      });
+    }
+
+    function addDoctorQuestion() {
+      const input = document.getElementById('doc-new-question');
+      const val = input.value.trim();
+      if (!val) return;
+
+      let raw = getGenericUIField('doc_questions_raw', 'Best exercise to prepare for birth?,When should I take vitamin D?');
+      raw = raw ? `${raw},${val}` : val;
+      updateGenericUIField('doc_questions_raw', raw);
+      
+      input.value = '';
+      renderDoctorQuestions();
+    }
+
+    // Little heart BPM logic
+    function saveBabyHeartbeatBpm() {
+      const input = document.getElementById('heart-bpm-input');
+      const val = parseInt(input.value);
+      if (!val) return;
+
+      AppState.babyBpm = val;
+      saveStateToLocalStorage();
+      
+      document.getElementById('heartbeat-bpm-label').innerText = `BPM: ${val} BEATS`;
+      
+      // Speed up animation according to BPM input
+      const pulseDuration = (60 / val) + 's';
+      document.getElementById('heartbeat-pulse-sphere').style.animationDuration = pulseDuration;
+      
+      input.value = '';
+      triggerCanvasSparksCenter();
+    }
+
+    // =========================================================================
+    // LETTERS TO BABY STATIONERY BOX (PAGE 5)
+    // =========================================================================
+    function rotateLetterPrompt() {
+      AppState.currentLetterPromptIndex = (AppState.currentLetterPromptIndex + 1) % AppState.letterPrompts.length;
+      document.getElementById('prompt-suggested-label').innerText = `PROMPT SUGGESTION: "${AppState.letterPrompts[AppState.currentLetterPromptIndex]}"`;
+    }
+
+    function saveLetterToStationery() {
+      const title = document.getElementById('letter-memory-title').value.trim();
+      const text = document.getElementById('letter-content-body').value.trim();
+
+      if (!title || !text) {
+        alert('Give your letter a title and content before sealing 🎀');
+        return;
+      }
+
+      const newLetter = {
+        id: Date.now(),
+        title: title,
+        week: AppState.currentWeekSelected,
+        text: text
+      };
+
+      AppState.lettersToBaby.push(newLetter);
+      saveStateToLocalStorage();
+      renderLettersArchive();
+
+      // Reset
+      document.getElementById('letter-memory-title').value = '';
+      document.getElementById('letter-content-body').value = '';
+      triggerMainCelebrationConfetti(document.getElementById('sealed-letters-archive'));
+    }
+
+    function renderLettersArchive() {
+      const parent = document.getElementById('sealed-letters-archive');
+      parent.innerHTML = '';
+
+      if (AppState.lettersToBaby.length === 0) {
+        parent.innerHTML = `<div style="font-size: 13px; color: var(--text-muted); font-style: italic;">No sealed letters file inside this drawer...</div>`;
+        return;
+      }
+
+      AppState.lettersToBaby.forEach(letter => {
+        const item = document.createElement('div');
+        item.className = 'letter-accordion-card';
+        item.innerHTML = `
+          <div style="display: flex; justify-content: space-between; align-items: center;" onclick="toggleLetterAccordion(this)">
+            <div>
+              <span style="font-family: 'Playfair Display', serif; font-style: italic; font-weight: 500; font-size: 15px;">"${letter.title}"</span>
+              <div style="font-size: 11px; color: var(--text-soft); margin-top: 2px;">Logged at Week ${letter.week}</div>
+            </div>
+            <span style="font-size: 12px; color: var(--lavender-main);">🎀</span>
+          </div>
+          <div class="letter-accordion-content">
+            <p>${letter.text.replace(/\n/g, '<br>')}</p>
+            <div style="display: flex; justify-content: flex-end; margin-top: 10px;">
+              <button class="coquette-btn" onclick="deleteLetter(${letter.id})" style="font-size: 8px; padding: 3px 8px; border-color: transparent;">Discard</button>
+            </div>
+          </div>
+        `;
+        parent.appendChild(item);
+      });
+    }
+
+    function toggleLetterAccordion(headerEl) {
+      const card = headerEl.parentElement;
+      card.classList.toggle('open');
+    }
+
+    function deleteLetter(id) {
+      AppState.lettersToBaby = AppState.lettersToBaby.filter(l => l.id !== id);
+      saveStateToLocalStorage();
+      renderLettersArchive();
+    }
+
+    // =========================================================================
+    // BABY'S DAILY LOG FEEDING & SLEEP (PAGE 6)
+    // =========================================================================
+    function toggleFeedingType(type) {
+      AppState.babyFeedType = type;
+      const box = document.getElementById('feeding-type-container');
+      box.innerHTML = '';
+
+      if (type === 'breast') {
+        box.innerHTML = `
+          <div style="display: flex; gap: 10px;">
+            <button class="coquette-btn" id="breast-left-btn" onclick="selectBreastSide('Left')">Left Side</button>
+            <button class="coquette-btn" id="breast-right-btn" onclick="selectBreastSide('Right')">Right Side</button>
+          </div>
+          <div style="display: flex; flex-direction: column; margin-top: 10px;">
+            <label style="font-size: 11px;">Duration (minutes)</label>
+            <input type="number" id="feed-breast-duration" class="coquette-input" placeholder="e.g. 15">
+          </div>
+        `;
+      } else {
+        box.innerHTML = `
+          <div style="display: flex; flex-direction: column;">
+            <label style="font-size: 11px; margin-bottom: 4px;">Ounces / Milliliters</label>
+            <input type="text" id="feed-bottle-amount" class="coquette-input" placeholder="e.g. 4 oz">
+          </div>
+        `;
+      }
+    }
+
+    let selectedBreastSideVal = 'Left';
+    function selectBreastSide(side) {
+      selectedBreastSideVal = side;
+      document.getElementById('breast-left-btn').classList.remove('active');
+      document.getElementById('breast-right-btn').classList.remove('active');
+      
+      if (side === 'Left') {
+        document.getElementById('breast-left-btn').classList.add('active');
+      } else {
+        document.getElementById('breast-right-btn').classList.add('active');
+      }
+    }
+
+    function saveFeedingEvent() {
+      const now = new Date();
+      const timeStr = now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+      
+      let details = '';
+      if (AppState.babyFeedType === 'breast') {
+        const dur = document.getElementById('feed-breast-duration').value || '10';
+        details = `Breast feeding (${selectedBreastSideVal} side, ${dur} mins)`;
+      } else {
+        const amt = document.getElementById('feed-bottle-amount').value || '3 oz';
+        details = `Bottle feeding (${amt})`;
+      }
+
+      AppState.babyFeedLogs.push({ time: timeStr, text: details });
+      saveStateToLocalStorage();
+      renderFeedingLogsSummary();
+    }
+
+    function renderFeedingLogsSummary() {
+      const parent = document.getElementById('feeding-today-summary');
+      parent.innerHTML = '';
+
+      if (AppState.babyFeedLogs.length === 0) {
+        parent.innerHTML = `<span style="font-size: 12px; color: var(--text-muted); font-style: italic;">No feeding sessions logged today.</span>`;
+        return;
+      }
+
+      AppState.babyFeedLogs.forEach(feed => {
+        const row = document.createElement('div');
+        row.style.fontSize = '12px';
+        row.style.marginBottom = '6px';
+        row.innerHTML = `🍼 <strong>${feed.time}</strong> - ${feed.text}`;
+        parent.appendChild(row);
+      });
+    }
+
+    // Sleeping visual tracking
+    function saveBabySleepEvent() {
+      const start = document.getElementById('sleep-start-time').value;
+      const end = document.getElementById('sleep-end-time').value;
+      const type = document.getElementById('sleep-type-select').value;
+
+      if (!start || !end) {
+        alert('Please specify fell asleep and woke up times 🌸');
+        return;
+      }
+
+      AppState.babySleepLogs.push({ start, end, type });
+      saveStateToLocalStorage();
+      renderSleepLogsSummary();
+    }
+
+    function renderSleepLogsSummary() {
+      const parent = document.getElementById('sleep-today-summary');
+      parent.innerHTML = '';
+
+      if (AppState.babySleepLogs.length === 0) {
+        parent.innerHTML = `<span style="font-size: 12px; color: var(--text-muted); font-style: italic;">No sleeping entries logged yet.</span>`;
+        return;
+      }
+
+      AppState.babySleepLogs.forEach(sleep => {
+        const row = document.createElement('div');
+        row.style.fontSize = '12px';
+        row.style.marginBottom = '6px';
+        row.innerHTML = `😴 <strong>${sleep.start} to ${sleep.end}</strong> (${sleep.type})`;
+        parent.appendChild(row);
+      });
+    }
+
+    // Diaper tallies
+    function incrementDiaperTally(type) {
+      if (type === 'wet') {
+        AppState.babyDiaperWet++;
+      } else {
+        AppState.babyDiaperDirty++;
+      }
+      saveStateToLocalStorage();
+      
+      document.getElementById('diaper-current-summary').innerText = `Wet: ${AppState.babyDiaperWet} · Dirty: ${AppState.babyDiaperDirty}`;
+      
+      const summaryBox = document.getElementById('diaper-current-summary');
+      launchSparkleConfetti(summaryBox);
+    }
+
+    // =========================================================================
+    // MILESTONES CONTROLLER (PAGE 7)
+    // =========================================================================
+    function renderMilestones() {
+      const parent = document.getElementById('milestones-card-grid');
+      parent.innerHTML = '';
+
+      AppState.milestones.forEach(m => {
+        const card = document.createElement('div');
+        card.className = `coquette-card ${m.achieved ? 'active' : ''}`;
+        if (m.achieved) {
+          card.style.background = 'linear-gradient(135deg, var(--lavender-pale), var(--blush-pale))';
+          card.style.border = '1px solid var(--gold-soft)';
+        }
+
+        card.innerHTML = `
+          <div style="font-size: 34px; margin-bottom: 12px;">${m.name.split(' ')[1]}</div>
+          <h3 style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; color: var(--lavender-dark);">${m.name.split(' ')[0]}</h3>
+          <p style="font-size: 12px; color: var(--text-mid); margin-top: 6px; margin-bottom: 12px;">${m.desc}</p>
+          
+          <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px dashed var(--border-light); padding-top: 10px;">
+            <label class="coquette-checkbox">
+              <input type="checkbox" ${m.achieved ? 'checked' : ''} onchange="toggleMilestoneAchieve('${m.id}', this)">
+              <span class="checkmark"></span>
+              <span class="checkbox-label" style="font-size: 11.5px;">Achieved?</span>
+            </label>
+            <span style="font-size: 11px; font-weight: 500; color: var(--gold-deep);">${m.achieved ? 'Achieved! ✨' : ''}</span>
+          </div>
+        `;
+        parent.appendChild(card);
+      });
+    }
+
+    function toggleMilestoneAchieve(id, checkboxEl) {
+      const idx = AppState.milestones.findIndex(m => m.id === id);
+      if (idx !== -1) {
+        AppState.milestones[idx].achieved = checkboxEl.checked;
+        saveStateToLocalStorage();
+        renderMilestones();
+        
+        if (checkboxEl.checked) {
+          triggerMainCelebrationConfetti(checkboxEl.parentElement);
+        }
+      }
+    }
+
+    // =========================================================================
+    // SLEEP SCHEDULE GUIDELINES (PAGE 8)
+    // =========================================================================
+    const sleepScheduleGuidelines = {
+      Newborn: [
+        { time: "Day Sleep", details: "Frequent irregular naps lasting 30 minutes to 3 hours." },
+        { time: "Night Sleep", details: "Frequent waking intervals for feeds. Typical total daily sleep: 14 - 17 hours." },
+        { time: "Mama Tip", details: "Sleep when baby sleeps. Let laundry wait. Your healing matters most." }
+      ],
+      Infant: [
+        { time: "Morning Nap (9:00 AM)", details: "Gentle morning sleep lasting around 1 to 1.5 hours." },
+        { time: "Afternoon Nap (1:00 PM)", details: "Restorative afternoon sleep cycle of 1.5 to 2 hours." },
+        { time: "Bedtime (7:00 PM)", details: "Night sleep routine. Healthy stretches start maturing." }
+      ],
+      Older: [
+        { time: "Morning Rest (10:00 AM)", details: "Consistent 1-hour restful developmental nap." },
+        { time: "Afternoon Rest (2:30 PM)", details: "Recharging nap of 1 to 1.5 hours to fuel discovery." },
+        { time: "Night Bedtime (7:30 PM)", details: "Predictable sleeping routines with overnight consolidation." }
+      ]
+    };
+
+    function updateSuggestedSleepTimeline(age) {
+      const parent = document.getElementById('suggested-sleep-steps');
+      parent.innerHTML = '';
+      const list = sleepScheduleGuidelines[age];
+
+      list.forEach(item => {
+        const step = document.createElement('div');
+        step.style.display = 'flex';
+        step.style.gap = '12px';
+        step.style.padding = '10px 0';
+        step.style.borderBottom = '1px dashed var(--border-light)';
+        step.innerHTML = `
+          <div style="font-weight: 500; font-size: 13.5px; color: var(--lavender-deep); min-width: 140px;">${item.time}</div>
+          <div style="font-size: 13px; color: var(--text-dark);">${item.details}</div>
+        `;
+        parent.appendChild(step);
+      });
+    }
+
+    // =========================================================================
+    // POSTPARTUM CALM CENTER (PAGE 9)
+    // =========================================================================
+    const postpartumValidateMemos = {
+      joyful: "Your heart is full of sunshine today. Cherish these warm glowing hours and anchor them in memory.",
+      flowing: "Going with the flow is the ultimate wisdom of early motherhood. You are managing beautifully.",
+      managing: "One breath at a time is exactly how we climb mountains. Breathe deep. You are fully capable.",
+      struggling: "It is completely okay to struggle. Motherhood is immensely demanding. Reach out, let someone hold baby, and offer yourself radical tenderness."
+    };
+
+    function selectPostpartumFeeling(pillEl, type) {
+      document.querySelectorAll('.emotion-level-pill').forEach(p => p.classList.remove('selected'));
+      pillEl.classList.add('selected');
+      
+      const responseBox = document.getElementById('emotion-support-response-card');
+      responseBox.style.display = 'block';
+      responseBox.querySelector('p').innerText = postpartumValidateMemos[type];
+      
+      launchSparkleConfetti(pillEl);
+    }
+
+    // Breathing box visual interactive loops
+    function startCompassionateBreathing() {
+      stopCompassionateBreathing(); // Reset any existing interval
+      const bubble = document.getElementById('calm-breath-bubble');
+      const phases = ['Breathe In...', 'Hold Breath...', 'Breathe Out...', 'Hold Breath...'];
+      AppState.calmBreathingPhase = 0;
+
+      const triggerPhase = () => {
+        bubble.innerText = phases[AppState.calmBreathingPhase];
+        
+        // Scale animations mimicking physical expand
+        if (AppState.calmBreathingPhase === 0) {
+          bubble.style.transform = 'scale(1.4)';
+        } else if (AppState.calmBreathingPhase === 2) {
+          bubble.style.transform = 'scale(1)';
+        }
+
+        AppState.calmBreathingPhase = (AppState.calmBreathingPhase + 1) % 4;
+      };
+
+      triggerPhase();
+      AppState.calmBreathingInterval = setInterval(triggerPhase, 4000);
+    }
+
+    function stopCompassionateBreathing() {
+      if (AppState.calmBreathingInterval) {
+        clearInterval(AppState.calmBreathingInterval);
+        AppState.calmBreathingInterval = null;
+      }
+      const bubble = document.getElementById('calm-breath-bubble');
+      bubble.innerText = "Begin Quietly";
+      bubble.style.transform = 'scale(1)';
+    }
+
+    // =========================================================================
+    // JOURNAL & DIARY SECTION (PAGE 10)
+    // =========================================================================
+    function renderJournalSidebar() {
+      const parent = document.getElementById('journal-sidebar-box');
+      parent.innerHTML = '';
+      
+      AppState.journalEntries.forEach(entry => {
+        const pill = document.createElement('div');
+        pill.className = `journal-sidebar-pill ${entry.id === AppState.activeJournalEntryId ? 'active' : ''}`;
+        pill.innerHTML = `
+          <div style="font-weight: 500; font-size: 13px;">${entry.title || 'Untitled Memory'}</div>
+          <div style="font-size: 10px; color: var(--text-soft); margin-top: 2px;">Week ${entry.week} diary page</div>
+        `;
+        pill.setAttribute('onclick', `openJournalEntryInEditor(${entry.id})`);
+        parent.appendChild(pill);
+      });
+    }
+
+    function createNewJournalEntry() {
+      const newEntry = {
+        id: Date.now(),
+        title: 'Fresh Memory Title',
+        week: AppState.currentWeekSelected,
+        text: 'Today I noticed...'
+      };
+      AppState.journalEntries.push(newEntry);
+      saveStateToLocalStorage();
+      openJournalEntryInEditor(newEntry.id);
+    }
+
+    function openJournalEntryInEditor(id) {
+      AppState.activeJournalEntryId = id;
+      const entry = AppState.journalEntries.find(e => e.id === id);
+      if (entry) {
+        document.getElementById('journal-active-title').value = entry.title;
+        document.getElementById('journal-active-body').value = entry.text;
+      }
+      renderJournalSidebar();
+    }
+
+    function saveActiveJournalEntry() {
+      const id = AppState.activeJournalEntryId;
+      const idx = AppState.journalEntries.findIndex(e => e.id === id);
+      if (idx !== -1) {
+        AppState.journalEntries[idx].title = document.getElementById('journal-active-title').value.trim();
+        AppState.journalEntries[idx].text = document.getElementById('journal-active-body').value.trim();
+        saveStateToLocalStorage();
+        renderJournalSidebar();
+        triggerCanvasSparksCenter();
+      }
+    }
+
+    // =========================================================================
+    // BABY BOOK DETAILS SAVE (PAGE 11)
+    // =========================================================================
+    function saveBabyBookDetails() {
+      updateGenericUIField('book_birth_date', document.getElementById('book-birth-date').value);
+      updateGenericUIField('book_birth_time', document.getElementById('book-birth-time').value);
+      updateGenericUIField('book_birth_weight', document.getElementById('book-birth-weight').value);
+      updateGenericUIField('book_birth_location', document.getElementById('book-birth-location').value);
+      updateGenericUIField('book_birth_eyes', document.getElementById('book-birth-eyes').value);
+      updateGenericUIField('book_first_days', document.getElementById('book-first-days').value);
+      updateGenericUIField('book_wishes', document.getElementById('book-wishes').value);
+    }
+
+    // =========================================================================
+    // GRATITUDE JAR CONTROLLER (PAGE 12)
+    // =========================================================================
+    function saveNewGratitudeJarEntry() {
+      const input = document.getElementById('grat-line-input');
+      const val = input.value.trim();
+      if (!val) return;
+
+      AppState.gratitudeLines.push(val);
+      saveStateToLocalStorage();
+      input.value = '';
+      
+      renderGratitudeJar();
+      triggerMainCelebrationConfetti(document.getElementById('grat-line-input'));
+    }
+
+    function renderGratitudeJar() {
+      const parent = document.getElementById('saved-gratitude-list');
+      parent.innerHTML = '';
+      
+      AppState.gratitudeLines.forEach(line => {
+        const item = document.createElement('div');
+        item.style.fontSize = '12px';
+        item.style.marginBottom = '6px';
+        item.innerHTML = `🌟 <span>${line}</span>`;
+        parent.appendChild(item);
+      });
+
+      // Adjust SVGs liquid height according to log counts
+      const count = AppState.gratitudeLines.length;
+      document.getElementById('grat-count-summary').innerText = `${count} Blessings recorded`;
+
+      // Fill Jar calculation
+      const fillHeight = Math.min(count * 8, 100);
+      const yValue = 138 - fillHeight;
+      const fillPath = document.getElementById('jar-liquid-fill');
+      
+      if (count > 0) {
+        fillPath.setAttribute('d', `M 12 ${yValue} L 12 132 Q 12 138 20 138 L 80 138 Q 88 138 88 132 L 88 ${yValue} Z`);
+      } else {
+        fillPath.setAttribute('d', `M 12 138 L 12 138 L 88 138 L 88 138 Z`); // Empty state
+      }
+    }
+
+    // =========================================================================
+    // FLOATING CANVAS ENGINE (ASTEROIDS, PARTICLES & RAINDROPS)
+    // =========================================================================
+    let canvas, ctx, particles = [];
+
+    function initAmbientCanvas() {
+      canvas = document.getElementById('ambient-canvas');
+      ctx = canvas.getContext('2d');
+      resizeCanvas();
+
+      window.addEventListener('resize', resizeCanvas);
+
+      for (let i = 0; i < 20; i++) {
+        particles.push(createAmbientParticle());
+      }
+      loopAmbientCanvas();
+    }
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+
+    function createAmbientParticle() {
+      return {
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        size: 1 + Math.random() * 2.5,
+        speedX: -0.2 + Math.random() * 0.4,
+        speedY: -0.15 + Math.random() * 0.3,
+        opacity: 0.15 + Math.random() * 0.4,
+        char: ['✦', '✿', '•'][Math.floor(Math.random() * 3)]
+      };
+    }
+
+    function loopAmbientCanvas() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      
+      particles.forEach(p => {
+        p.x += p.speedX;
+        p.y += p.speedY;
+
+        // Reset positions if bounds exceeded
+        if (p.x < 0) p.x = canvas.width;
+        if (p.x > canvas.width) p.x = 0;
+        if (p.y < 0) p.y = canvas.height;
+        if (p.y > canvas.height) p.y = 0;
+
+        ctx.fillStyle = `rgba(185, 157, 214, ${p.opacity})`;
+        ctx.font = `${p.size * 6}px 'Josefin Sans'`;
+        ctx.fillText(p.char, p.x, p.y);
+      });
+
+      requestAnimationFrame(loopAmbientCanvas);
+    }
+
+    function triggerCanvasSparksCenter() {
+      for (let i = 0; i < 30; i++) {
+        const p = {
+          x: canvas.width / 2,
+          y: canvas.height / 2,
+          size: 3 + Math.random() * 5,
+          speedX: -5 + Math.random() * 10,
+          speedY: -6 + Math.random() * 12,
+          opacity: 0.8,
+          char: ['🌸', '✨', '💗', '🎀'][Math.floor(Math.random() * 4)]
+        };
+        particles.push(p);
+
+        setTimeout(() => {
+          particles = particles.filter(part => part !== p);
+        }, 1500);
+      }
+    }
+
+    // =========================================================================
+    // VISUAL MICRO-INTERACTIONS
+    // =========================================================================
+    function launchSparkleConfetti(sourceEl) {
+      for (let i = 0; i < 10; i++) {
+        const conf = document.createElement('div');
+        conf.innerText = ['✨', '✿', '🌸', '💗'][Math.floor(Math.random() * 4)];
+        conf.style.position = 'absolute';
+        conf.style.fontSize = '12px';
+        conf.style.pointerEvents = 'none';
+        conf.style.zIndex = '500';
+        conf.style.left = '50%';
+        conf.style.top = '50%';
+        conf.style.transition = 'all 0.6s cubic-bezier(0.25, 1, 0.5, 1)';
+        
+        sourceEl.appendChild(conf);
+
+        const angle = Math.random() * Math.PI * 2;
+        const dist = 25 + Math.random() * 35;
+        const dx = Math.cos(angle) * dist;
+        const dy = Math.sin(angle) * dist;
+
+        setTimeout(() => {
+          conf.style.transform = `translate(${dx}px, ${dy}px) rotate(${Math.random() * 360}deg) scale(0.5)`;
+          conf.style.opacity = '0';
+        }, 20);
+
+        setTimeout(() => conf.remove(), 700);
+      }
+    }
+
+    function triggerMainCelebrationConfetti(parentEl) {
+      launchSparkleConfetti(parentEl);
+      triggerCanvasSparksCenter();
+    }
+
+    // Typewriter Subtitles visual loop
+    const typewriterPhrases = [
+      "You are growing a miracle 🌸",
+      "Your body is doing something magical ✨",
+      "Every heartbeat is a love song 💗",
+      "You were made for this, mama 🌿",
+      "Baby is so lucky to have you 🩰"
+    ];
+
+    let tIndex = 0;
+    let charIndex = 0;
+    let isDeleting = false;
+
+    function initTypewriterSubtitles() {
+      const container = document.getElementById('welcome-typewriter');
+      if (!container) return;
+      const currentFullPhrase = typewriterPhrases[tIndex];
+
+      if (!isDeleting) {
+        container.innerHTML = currentFullPhrase.substring(0, charIndex);
+        charIndex++;
+
+        if (charIndex > currentFullPhrase.length) {
+          isDeleting = true;
+          setTimeout(initTypewriterSubtitles, 2000); // Hold complete sentence
+          return;
+        }
+      } else {
+        container.innerHTML = currentFullPhrase.substring(0, charIndex);
+        charIndex--;
+
+        if (charIndex < 0) {
+          isDeleting = false;
+          tIndex = (tIndex + 1) % typewriterPhrases.length;
+        }
+      }
+
+      setTimeout(initTypewriterSubtitles, isDeleting ? 40 : 80);
+    }
+
+    function toggleDashboardEmotion(pillEl) {
+      pillEl.classList.toggle('selected');
+      if (pillEl.classList.contains('selected')) {
+        launchSparkleConfetti(pillEl);
+      }
+    }
+  </script>
+</body>
+</html>
